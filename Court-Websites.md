@@ -17,6 +17,7 @@ This page is a wiki. Please feel free to edit it as you work.
 ## Other Federal Courts of Special Jurisdiction or Administrative Boards ##
 * [Patent Trial and Appeal Board](http://www.patentboardferret.com/decisions)
 * [U.S. GAO](http://www.gao.gov/legal/index.html)
+* [Merit Systems Protection Board (Precedential)](http://mspb.gov/decisions/precdec.htm) and [Non-precedential](http://mspb.gov/decisions/nonprecdec.htm)
 
 ## Tribal Courts ##
 * [Here's a partial list](http://people.ischool.berkeley.edu/~bcarver/mediawiki/index.php/Court_Documents#Tribal_Courts)
