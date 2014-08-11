@@ -35,7 +35,7 @@ This page is a wiki. Please feel free to edit it as you work.
 
 ## Status of State Courts ##
 
-* Alabama - TODO (hard)
+* Alabama - TODO (hard) - **DONE**
 * [Alaska](http://www.courtrecords.alaska.gov/webdocs/opinions/sp.htm) - **DONE**
     * xpath examples of child, descendant, following-sibling
     * Multiple opinions listed under a single date
@@ -96,8 +96,8 @@ This page is a wiki. Please feel free to edit it as you work.
     * Releases opinions on Fridays and makes a separate page for each release date.
 * [Iowa Appeals](http://www.iowacourts.gov/About_the_Courts/Court_of_Appeals/Court_of_Appeals_Opinions/index.asp)  - **DONE**
 * [Kansas Supreme and Appellate](http://www.kscourts.org/Cases-and-Opinions/opinions/default.asp)  - **DONE**
-* [Kentucky Supreme and Appellate](http://apps.courts.ky.gov/supreme/sc_opinions.shtm)
-    * This uses the venerable dtsearch on the backend, which will return everything if you search for 'xfirstword'. Unfortunately, the name of the case is not included in this, making it nearly useless.
+* [Kentucky Supreme and Appellate](http://apps.courts.ky.gov/supreme/sc_opinions.shtm) - **DONE**
+    * This uses the venerable dtsearch on the backend, which will return everything if you search for 'xfirstword'. Unfortunately, the name of the case is not included in this, making it nearly useless. Good news! You can get the case name from a separate system! 
 * [Louisiana](http://search.lasc.org/advanced_search.htm) - **DONE**
     * Only provides results by search query, but a complete result set can be found with the following query: "court OR louisiana OR facts OR page OR district OR circuit OR state OR see". Those are among the top non-stopwords in CourtListener
 * [Maine](http://www.courts.maine.gov/opinions_orders/supreme/publishedopinions.shtml) - **DONE** 
@@ -105,7 +105,6 @@ This page is a wiki. Please feel free to edit it as you work.
 * [Maryland](http://www.mdcourts.gov/cgi-bin/indexlist.pl?court=both&year=2014&order=bydate&submit=Submit) - **DONE**
 * [Maryland Court of Special Appeals](http://www.mdcourts.gov/cgi-bin/indexlist.pl?court=cosa&year=2014&order=bydate&submit=Submit) - ** DONE**
 * [Massachusetts](http://www.massreports.com/slipops/redirect.aspx?location=sjcopinions) - **DONE**
-    * Begun by mlr, 2012-05-23, but stalled for no particular reason.
 * [Michigan](http://courts.mi.gov/opinions_orders/opinions_orders/Pages/default.aspx?SearchType=4&Status_Advanced=sct&FirstDate_Advanced=7%2f1%2f1996&LastDate_Advanced=3%2f1%2f2013) - **DONE**
 * Minnesota - **DONE**
     * Source can be [this](http://mn.gov/lawlib/archive/index.html) or [this](http://www.mncourts.gov/?page=230) (research needed).
@@ -132,15 +131,13 @@ This page is a wiki. Please feel free to edit it as you work.
 * [New Jersey Super Court Appellate Division](http://www.judiciary.state.nj.us/opinions/index.htm) - **DONE**
 * [New Mexico](http://www.nmcompcomm.us/nmcases/NMSCSlip.aspx) - **DONE**
 * [New Mexico Court of Appeals](http://www.nmcompcomm.us/nmcases/NMARYear.aspx?db=car&y1=%s&y2=%) - **DONE**
-* [New York](http://www.courts.state.ny.us/ctapps/decisions.htm)
-    * Claimed by Andrew, 2013-10-14, may have code in his fork.
+* [New York](http://www.courts.state.ny.us/ctapps/decisions.htm) - **DONE**
 * [North Carolina](http://appellate.nccourts.org/opinions/?c=sc&year=2014) - **DONE**
 * [North Dakota](http://www.ndcourts.gov/opinions/month/May2014.htm) - **DONE**
     * Shows how two example files can be used for extensive testing.
 * [North Dakota Court of Appeals](http://www.ndcourts.gov/opinions/month/May2014.htm) - **DONE**
 * [Ohio](http://www.sconet.state.oh.us/ROD/docs/default.asp?Page=1&Sort=docdecided%20DESC&PageSize=25&Source=0&iaFilter=2012&ColumnMask=669) - **DONE**
 * [Oklahoma](http://court-url.gov/some-path.html) - **DONE**
-    * Begun by Michael Lissner, but incomplete.
 * [Oregon](http://www.publications.ojd.state.or.us/Pages/OpinionsSC.aspx) - **DONE**
 * [Pennsylvania](http://www.pacourts.us/courts/supreme-court/court-opinions/) - **DONE**
 * [Rhode Island](http://www.courts.ri.gov/Courts/SupremeCourt/Opinions/Opinions%20%282012-2013%29.aspx) - **DONE**
@@ -149,11 +146,8 @@ This page is a wiki. Please feel free to edit it as you work.
 * [Tennessee](http://www.tsc.state.tn.us/courts/supreme-court/opinions) - **DONE**
 * [Tennessee Criminal Appellate Court](http://www.tsc.state.tn.us/courts/court-criminal-appeals/opinions) - **DONE**
 * [Tennessee Court of Appeals](http://www.tsc.state.tn.us/courts/court-appeals/opinions) - **DONE**
-* [Texas](http://www.search.txcourts.gov/Docket.aspx?coa=cossup&FullDate=5/24/2013)
-    * Begun by Michael Lissner but broken and fragile
-* Texas Appellate Divisions
-    * Begun by Michael Lissner
-    * Numerous webpages
+* [Texas](http://www.search.txcourts.gov/Docket.aspx?coa=cossup&FullDate=5/24/2013) - **DONE**
+* Texas Appellate Divisions - **DONE**
 * [Utah](http://www.utcourts.gov/opinions/supopin/index.htm) - **DONE**
 * [Vermont](http://info.libraries.vermont.gov/supct/op.html) - **DONE**
 * [Virginia](http://www.courts.state.va.us/scndex.htm) - **DONE** 
