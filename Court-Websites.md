@@ -14,6 +14,7 @@ This page is a wiki. Please feel free to edit it as you work.
 * We'll list those here:
 * [District Court of D.C.](https://ecf.dcd.uscourts.gov/cgi-bin/Opinions.pl?2014) (2014 page; set up a year variable in main scraper)
 * [District Court of D.C.](https://ecf.dcd.uscourts.gov/cgi-bin/Opinions.pl?) (everything for backscraper)
+* Additional district courts can be found on [Brian's Wiki](http://people.ischool.berkeley.edu/~bcarver/mediawiki/index.php/Federal_District_Court_Opinions).
 
 ## Federal Courts of Special Jurisdiction
 * [Patent Trial and Appeal Board](http://www.patentboardferret.com/decisions)
