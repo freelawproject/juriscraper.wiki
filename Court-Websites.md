@@ -6,6 +6,7 @@ This page keeps track of the progress of each court and its scraper. It is broke
 
 This page is a wiki. Please feel free to edit it as you work.
 
+
 # Federal and Tribal Courts #
 ## Federal District Courts ##
 * Most Federal District Courts are going to be handled by the WrittenOpinions report provided by PACER.
@@ -14,14 +15,49 @@ This page is a wiki. Please feel free to edit it as you work.
 * [District Court of D.C.](https://ecf.dcd.uscourts.gov/cgi-bin/Opinions.pl?2014) (2014 page; set up a year variable in main scraper)
 * [District Court of D.C.](https://ecf.dcd.uscourts.gov/cgi-bin/Opinions.pl?) (everything for backscraper)
 
-## Other Federal Courts of Special Jurisdiction or Administrative Boards ##
+## Federal Courts of Special Jurisdiction
 * [Patent Trial and Appeal Board](http://www.patentboardferret.com/decisions)
 * [U.S. GAO](http://www.gao.gov/legal/index.html)
 * [Merit Systems Protection Board (Precedential)](http://mspb.gov/decisions/precdec.htm) and [Non-precedential](http://mspb.gov/decisions/nonprecdec.htm)
+* [U.S. Court of Appeals for the Armed Forces](http://www.armfor.uscourts.gov/newcaaf/opinions.htm) **DONE**
+**[U.S. Army Court of Criminal Appeals](https://www.jagcnet.army.mil/8525749F007224E4)
+**[U.S. Navy-Marine Corps Court of Criminal Appeals](http://www.jag.navy.mil/courts/opinion_archive.htm)
+**[U.S. Coast Guard Court of Criminal Appeals](http://www.uscg.mil/Legal/cca/Court_of_Criminal_Appeals_Opinions/Year2013/Year2013.asp)
+**[U.S. Air Force Court of Criminal Appeals](http://afcca.law.af.mil/content/opinions.php%3Ftabid=3.html)
+* [Judicial Panel On Multidistrict Litigation](http://www.jpml.uscourts.gov/) (will need to use PACER as filing date not available otherwise)
+* [U.S. Court of Appeals for Veterans Claims](http://www.uscourts.cavc.gov/) **DONE** (except annual [zip files of opinions](http://www.uscourts.cavc.gov/research_court_cases/ArchivePanelJudgeDecisions.cfm) from 1989-1999 without metadata which are also available.)
+* [U.S. Court of Federal Claims](http://www.uscfc.uscourts.gov/) **DONE**
+* [U.S. Court of International Trade](http://www.cit.uscourts.gov/) **DONE**
+* [U.S. Tax Court](http://www.ustaxcourt.gov/) **DONE**
 
-## Tribal Courts ##
-* [Here's a partial list](http://people.ischool.berkeley.edu/~bcarver/mediawiki/index.php/Court_Documents#Tribal_Courts)
-## Military Court ##
+
+## Federal Bankruptcy Appellate Panels
+* [1st Cir. BAP](http://www.bap1.uscourts.gov/index.php?p=opnall) The only way to get date of opinion publication is to use their [search interface](http://www.bap1.uscourts.gov/index.php?p=opnsearch) and to ensure you get less than the max of 200 results, enter "96" "97" "98" ... "11" "12"... in the "Case number begins with" field. Unfortunately these searches do not create a stable URL.
+* [8th Cir. BAP](http://www.mow.uscourts.gov/bankruptcy/opinions/bap.html) We already get these opinions from the regular 8th Cir. page, but they are not clearly designated as BAP opinions there, so this page could be used to identify which 8th Cir. opinions are BAP opinions.
+* [9th Cir. BAP](http://www3.ce9.uscourts.gov/web/bap.nsf/by%20Date?OpenView) Seems their new opinions are (also?) on [this part of the ca9 site](http://www.ca9.uscourts.gov/bap/). **DONE**
+* [10th Cir. BAP](http://www.bap10.uscourts.gov/decisions.php) (poor metadata; only lists case number, does not provide case name or date; they do have a [plain text file](http://www.bap10.uscourts.gov/opinions/new/files.bbs) that appears to provide this metadata for at least the most recent case, maybe the most recent week, not clear, and by surfing directories one could get a "modified date" that is probably the opinion date, but who knows, and even then you'd still have no case name.)
+
+
+## Administrative Boards
+* [Board of Patent Appeals and Interferences](http://www.uspto.gov/ip/boards/bpai/decisions/prec/index.jsp) (precedential)
+* [Board of Veterans' Appeals](http://www.index.va.gov/search/va/bva.html)
+* [Board of Immigration Appeals](http://www.justice.gov/eoir/vll/intdec/lib_indecitnet.html)
+
+## Tribal Courts
+* [Assiniboine & Sioux](http://indianlaw.mt.gov/fortpeck/decisions/default.mcpx) Montana Law Library (not sure if updated or historical only)
+* [Cherokee Nation](http://www.cherokeecourts.org/SupremeCourt/SupremeCourtCaseInformationandOpinions.aspx) Multiple pages appears to cover decades of Judicial Appeals Tribunal and Supreme Court Opinions 
+* [Confederated Salish & Kootenai](http://indianlaw.mt.gov/salishkootenai/decisions/default.mcpx) Montana Law Library (not sure if updated or historical only)
+* [Crow](http://indianlaw.mt.gov/crow/decisions/default.mcpx) Montana Law Library (not sure if updated or historical only)
+* [Grand Ronde](http://www.grandronde.org/archives/) (Javascript-based file folder system)
+* [Ho-Chunk Nation](http://www.ho-chunknation.com/?PageId=28) (image-based pdfs)
+** [Ho-Chunk Nation Supreme Court](http://www.ho-chunknation.com/?PageId=108)
+** [Ho-Chunk Nation Trial Court](http://www.ho-chunknation.com/?PageId=115)
+*** [Ho-Chunk Nation Trial Court Redistricting and Reapportionment Cases](http://ho-chunknation.com/?PageId=211)
+* [Oneida Reporter](http://www.oneidanation.org/government/page.aspx?id=5096) (1992-2008) [Oneida Trial and Appellate Opinions](http://www.oneidanation.org/government/page.aspx?id=4808) (2009-2010)
+* [Tribal Court Clearinghouse](http://www.picosearch.com/cgi-bin/ts.pl?keyword=&go.x=0&go.y=0&index=130686&calln=2&query=court&opt=ANY) (2700+ opinions can be found searching for 'court')
+* more...
+
+## Military Court
 * [U.S. Army Court of Criminal Appeals](https://www.jagcnet.army.mil/ACCAOpinions#) (Opinions, Memorandum Opinions, and Summary Dispositions)
 * [Navy-Marine Corps Court of Criminal Appeals](http://www.jag.navy.mil/courts/opinion_archive.htm)
 * [U.S. Air Force Court of Criminal Appeals](http://afcca.law.af.mil/content/opinions.php%3Ftabid=3.html)
@@ -161,10 +197,12 @@ This page is a wiki. Please feel free to edit it as you work.
 * [Wyoming](http://www.courts.state.wy.us/Opinions.aspx) - **DONE**
 
 ## Status of U.S. Territories Courts
-* American Samoa
+* [American Samoa](http://www.asbar.org/archive/resources.htm)
 * [Guam](http://www.guamsupremecourt.com/Opinions/opinions.html) Backscrapers to 1996 possible.
-* [Northern Marianas Islands](http://www.cnmilaw.org/judicialbranch/supremecourt.html) Backscrapers to 1989 possible.
-* Puerto Rico (en espanol)
+* Northern Marianas Islands
+    * [Supreme Court](http://www.cnmilaw.org/judicialbranch/supremecourt.html) Backscrapers to 1989 possible.
+    * [Superior Court](http://www.cnmilaw.org/superior_12.htm)
+* [Puerto Rico](http://www.ramajudicial.pr/RSS/opiniones.xml) (en espanol)
 * [U.S. Virgin Islands](http://www.visupremecourt.org/Opinions/Published_Opinions/2014_Published_Opinions/) Backscrapers to 2007 possible. Unpublished opinions also available.
      * [U.S. Virgin Islands Superior Court](http://www.visuperiorcourt.org/opinions/opinions.aspx)
 
