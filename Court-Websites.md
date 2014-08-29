@@ -103,8 +103,8 @@ This page is a wiki. Please feel free to edit it as you work.
 * Colorado - **DONE**
     * Court-provided pdf announcement difficult to work with
     * Contact in mid-2013 yielded no change
-    * Need to use [state bar page](http://www.cobar.org/opinions/index.cfm?courtid=2) TODO
-    * State Bar page for [Court of Appeals](http://www.cobar.org/opinions/index.cfm?courtid=1) TODO
+    * Need to use [state bar page](http://www.cobar.org/opinions/index.cfm?courtid=2)
+    * State Bar page for [Court of Appeals](http://www.cobar.org/opinions/index.cfm?courtid=1) **TODO but HARD** (Check with Mike if you want to work on this one.)
 * [Connecticut](http://jud.state.ct.us/external/supapp/aro.htm#Supreme) - **DONE**
     * Daily page + annual archive TODO
     * Archive pages list multiple opinions under one date; see Alaska for example scraper.
