@@ -210,13 +210,13 @@ This page is a wiki. Please feel free to edit it as you work.
 # By Technique #
 
 * Regular Expressions
-    * [California](https://bitbucket.org/mlissner/juriscraper/src/d799fa9c013ebb1801c0999bf88c30828c0ed75f/opinions/united_states/state/cal.py?at=default)
-    * [Massachusetts](https://bitbucket.org/mlissner/juriscraper/src/d799fa9c013ebb1801c0999bf88c30828c0ed75f/opinions/united_states/state/mass.py?at=default)
-    * [Rhode Island (precedential)](https://bitbucket.org/mlissner/juriscraper/src/d799fa9c013ebb1801c0999bf88c30828c0ed75f/opinions/united_states/state/ri_p.py?at=default)
-    * [Idaho Ct. Appeal (Civil) (backscraper)](https://bitbucket.org/mlissner/juriscraper/src/d799fa9c013ebb1801c0999bf88c30828c0ed75f/opinions/united_states_backscrapers/state/idahoctapp_civil.py?at=default)
-    * [South Dakota (backscraper)](https://bitbucket.org/mlissner/juriscraper/src/d799fa9c013ebb1801c0999bf88c30828c0ed75f/opinions/united_states_backscrapers/state/sd.py?at=default)
-    * [North Dakota (backscraper)](https://bitbucket.org/mlissner/juriscraper/src/d799fa9c013ebb1801c0999bf88c30828c0ed75f/opinions/united_states_backscrapers/state/nd.py?at=default)
-    * [1st Circuit](https://bitbucket.org/mlissner/juriscraper/src/d799fa9c013ebb1801c0999bf88c30828c0ed75f/opinions/united_states/federal_appellate/ca1.py?at=default)
-    * [8th Circuit](https://bitbucket.org/mlissner/juriscraper/src/d799fa9c013ebb1801c0999bf88c30828c0ed75f/opinions/united_states/federal_appellate/ca8.py?at=default)
-    * [U.S. Court of Federal Claims](https://bitbucket.org/mlissner/juriscraper/src/d799fa9c013ebb1801c0999bf88c30828c0ed75f/opinions/united_states/federal_special/uscfc.py?at=default)
-    * [U.S. Court of Federal Claims (Vaccine) (unpublished)](https://bitbucket.org/mlissner/juriscraper/src/d799fa9c013ebb1801c0999bf88c30828c0ed75f/opinions/united_states/federal_special/uscfc_vaccine_u.py?at=default)
+    * [California](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states/state/cal.py)
+    * [Massachusetts](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states/state/mass.py)
+    * [Rhode Island (precedential)](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states/state/ri_p.py)
+    * [Idaho Ct. Appeal (Civil) (backscraper)](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states_backscrapers/state/idahoctapp_civil.py)
+    * [South Dakota (backscraper)](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states_backscrapers/state/sd.py)
+    * [North Dakota (backscraper)](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states_backscrapers/state/nd.py)
+    * [1st Circuit](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states/federal_appellate/ca1.py)
+    * [8th Circuit](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states/federal_appellate/ca8.py)
+    * [U.S. Court of Federal Claims](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states/federal_special/uscfc.py)
+    * [U.S. Court of Federal Claims (Vaccine) (unpublished)](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states/federal_special/uscfc_vaccine_u.py)
