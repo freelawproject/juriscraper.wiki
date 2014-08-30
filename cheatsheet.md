@@ -4,13 +4,13 @@ You need four or five tools:
 2. lxml-xpath-tester: for testing xpath queries; See http://xpath.courtlistener.com
 3. ipython: run and test code (your IDE may do this)
 4. http://www.gskinner.com/RegExr/ : test regular expressions
-5. mercurial and bitbucket.
+5. git and github.
 
-Assuming you have mercurial installed, have a bitbucket login and have forked juriscraper on bitbucket, and have locally cloned your fork of juriscraper (do: hg clone https://bitbucket.org/YOURUSERNAME/juriscraper )
+Assuming you have git installed, have a github login and have forked juriscraper on github, and have locally cloned your fork of juriscraper (do: git clone https://github.com/YOURUSERNAME/juriscraper.git )
 
 An ipython example, assuming you are editing the file "armfor.py":
 
-cd /path/to/your/clone/of/juriscraper/
+cd /usr/local/juriscraper
 
 ipython
 
@@ -32,27 +32,26 @@ print site
 
  But always test with: 
 
-cd /usr/local/juriscraper (or whatever the path to your juriscraper is)
+cd /usr/local/juriscraper
 
-python sample_caller.py -c opinions.united_states.federal.armfor -b -vv
+python sample_caller.py -c opinions.united_states.federal_special.armfor -b -vv
 
 and
 
 python tests/tests.py
 
-hg add [path_to_your_file/file.py]
+git add [path_to_your_file/file.py]
 
-hg status -do things look sane?
+git status -do things look sane?
 
-hg commit -type a summary msg
+git commit
 
+or if you just have one thing to commit:
 
- or if you just have one thing to commit:
+git commit -m "commit message" filename
 
-hg commit -m "commit message" filename
+git push -use your github login
 
-hg push -use your bitbucket login
+go to github and issue pull request.
 
-go to bitbucket and issue pull request.
-
-Common mistake: if you create a new scraper, be sure to add its filename to the __init__.py file in its directory.
+Common mistake: if you create a new scraper, be sure to add its filename to the \_\_init\_\_.py file in its directory.
