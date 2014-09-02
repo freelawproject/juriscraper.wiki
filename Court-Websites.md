@@ -19,24 +19,25 @@ This page is a wiki. Please feel free to edit it as you work.
 ## Federal Courts of Special Jurisdiction
 * [Patent Trial and Appeal Board](http://www.patentboardferret.com/decisions)
 * [U.S. GAO](http://www.gao.gov/legal/index.html)
-* [Merit Systems Protection Board (Precedential)](http://mspb.gov/decisions/precdec.htm) and [Non-precedential](http://mspb.gov/decisions/nonprecdec.htm) - **DONE**
-* [U.S. Court of Appeals for the Armed Forces](http://www.armfor.uscourts.gov/newcaaf/opinions.htm) **DONE**
+* **DONE** [Merit Systems Protection Board (Precedential)](http://mspb.gov/decisions/precdec.htm) and [Non-precedential](http://mspb.gov/decisions/nonprecdec.htm)
+* **DONE** [U.S. Court of Appeals for the Armed Forces](http://www.armfor.uscourts.gov/newcaaf/opinions.htm)
     * [U.S. Army Court of Criminal Appeals](https://www.jagcnet.army.mil/8525749F007224E4)
     * [U.S. Navy-Marine Corps Court of Criminal Appeals](http://www.jag.navy.mil/courts/opinion_archive.htm)
     * [U.S. Coast Guard Court of Criminal Appeals](http://www.uscg.mil/Legal/cca/Court_of_Criminal_Appeals_Opinions/Year2013/Year2013.asp)
     * [U.S. Air Force Court of Criminal Appeals](http://afcca.law.af.mil/content/opinions.php%3Ftabid=3.html)
 * [Judicial Panel On Multidistrict Litigation](http://www.jpml.uscourts.gov/) (will need to use PACER as filing date not available otherwise)
-* [U.S. Court of Appeals for Veterans Claims](http://www.uscourts.cavc.gov/) **DONE** (except annual [zip files of opinions](http://www.uscourts.cavc.gov/research_court_cases/ArchivePanelJudgeDecisions.cfm) from 1989-1999 without metadata which are also available.)
-* [U.S. Court of Federal Claims](http://www.uscfc.uscourts.gov/) **DONE**
-* [U.S. Court of International Trade](http://www.cit.uscourts.gov/) **DONE**
-* [U.S. Tax Court](http://www.ustaxcourt.gov/) **DONE**
+* **DONE-ISH**[U.S. Court of Appeals for Veterans Claims](http://www.uscourts.cavc.gov/) 
+    * (except annual [zip files of opinions](http://www.uscourts.cavc.gov/research_court_cases/ArchivePanelJudgeDecisions.cfm) from 1989-1999 without metadata which are also available.)
+* **DONE** [U.S. Court of Federal Claims](http://www.uscfc.uscourts.gov/)
+* **DONE** [U.S. Court of International Trade](http://www.cit.uscourts.gov/)
+* **DONE** [U.S. Tax Court](http://www.ustaxcourt.gov/)
 
 
 ## Federal Bankruptcy Appellate Panels
 * [1st Cir. BAP](http://www.bap1.uscourts.gov/index.php?p=opnall) The only way to get date of opinion publication is to use their [search interface](http://www.bap1.uscourts.gov/index.php?p=opnsearch) and to ensure you get less than the max of 200 results, enter "96" "97" "98" ... "11" "12"... in the "Case number begins with" field. Unfortunately these searches do not create a stable URL.
 * [8th Cir. BAP](http://www.mow.uscourts.gov/bankruptcy/opinions/bap.html) We already get these opinions from the regular 8th Cir. page, but they are not clearly designated as BAP opinions there, so this page could be used to identify which 8th Cir. opinions are BAP opinions.
-* [9th Cir. BAP](http://www3.ce9.uscourts.gov/web/bap.nsf/by%20Date?OpenView) Seems their new opinions are (also?) on [this part of the ca9 site](http://www.ca9.uscourts.gov/bap/). **DONE**
-* [10th Cir. BAP](http://www.bap10.uscourts.gov/decisions.php) (poor metadata; only lists case number, does not provide case name or date; they do have a [plain text file](http://www.bap10.uscourts.gov/opinions/new/files.bbs) that appears to provide this metadata for at least the most recent case, maybe the most recent week, not clear, and by surfing directories one could get a "modified date" that is probably the opinion date, but who knows, and even then you'd still have no case name.) - **DONE**
+* **DONE** [9th Cir. BAP](http://www3.ce9.uscourts.gov/web/bap.nsf/by%20Date?OpenView) Seems their new opinions are (also?) on [this part of the ca9 site](http://www.ca9.uscourts.gov/bap/). 
+* **DONE** [10th Cir. BAP](http://www.bap10.uscourts.gov/decisions.php) (poor metadata; only lists case number, does not provide case name or date; they do have a [plain text file](http://www.bap10.uscourts.gov/opinions/new/files.bbs) that appears to provide this metadata for at least the most recent case, maybe the most recent week, not clear, and by surfing directories one could get a "modified date" that is probably the opinion date, but who knows, and even then you'd still have no case name.)
 
 
 ## Administrative Boards
@@ -51,9 +52,9 @@ This page is a wiki. Please feel free to edit it as you work.
 * [Crow](http://indianlaw.mt.gov/crow/decisions/default.mcpx) Montana Law Library (not sure if updated or historical only)
 * [Grand Ronde](http://www.grandronde.org/archives/) (Javascript-based file folder system)
 * [Ho-Chunk Nation](http://www.ho-chunknation.com/?PageId=28) (image-based pdfs)
-** [Ho-Chunk Nation Supreme Court](http://www.ho-chunknation.com/?PageId=108)
-** [Ho-Chunk Nation Trial Court](http://www.ho-chunknation.com/?PageId=115)
-*** [Ho-Chunk Nation Trial Court Redistricting and Reapportionment Cases](http://ho-chunknation.com/?PageId=211)
+    * [Ho-Chunk Nation Supreme Court](http://www.ho-chunknation.com/?PageId=108)
+    * [Ho-Chunk Nation Trial Court](http://www.ho-chunknation.com/?PageId=115)
+        * [Ho-Chunk Nation Trial Court Redistricting and Reapportionment Cases](http://ho-chunknation.com/?PageId=211)
 * [Oneida Reporter](http://www.oneidanation.org/government/page.aspx?id=5096) (1992-2008) [Oneida Trial and Appellate Opinions](http://www.oneidanation.org/government/page.aspx?id=4808) (2009-2010)
 * [Tribal Court Clearinghouse](http://www.picosearch.com/cgi-bin/ts.pl?keyword=&go.x=0&go.y=0&index=130686&calln=2&query=court&opt=ANY) (2700+ opinions can be found searching for 'court')
 * more...
@@ -72,130 +73,130 @@ This page is a wiki. Please feel free to edit it as you work.
 
 ## Status of State Courts ##
 
-* Alabama - TODO (hard) - **DONE**
-* [Alaska](http://www.courtrecords.alaska.gov/webdocs/opinions/sp.htm) - **DONE**
+* **DONE** Alabama 
+* **DONE** [Alaska](http://www.courtrecords.alaska.gov/webdocs/opinions/sp.htm)
     * xpath examples of child, descendant, following-sibling
     * Multiple opinions listed under a single date
     * Assumes precedential
-* [Arizona](http://www.azcourts.gov/opinions/SearchOpinions.aspx?year=2013&court=999) - **DONE**
+* **DONE** [Arizona](http://www.azcourts.gov/opinions/SearchOpinions.aspx?year=2013&court=999)
     * Titlecase used on case_names field
     * xpath examples of `'contains @id'`
     * Arizona Court of Appeals
-         * [Division 1](http://www.azcourts.gov/opinions/SearchOpinionsMemoDecs.aspx?court=998) **DONE**
+         * **DONE** [Division 1](http://www.azcourts.gov/opinions/SearchOpinionsMemoDecs.aspx?court=998)
          * [Division 2](https://www.appeals2.az.gov/ODSPlus/recentDecisions2.cfm) - TODO (Brian and Deb worked on this but ultimately could not figure it out. Would get fewer old opinions, but a more reasonable page by using [their RSS feed](http://www.appeals2.az.gov/AZAppealsFeed.xml).)
-    * [Arizona Tax Court](http://www.superiorcourt.maricopa.gov/SuperiorCourt/TaxCourt/decisions.asp) TODO
-* [Arkansas](http://opinions.aoc.arkansas.gov/WebLink8/Browse.aspx?startid=40626) - **DONE**
+    * **DONE** [Arizona Tax Court](http://www.superiorcourt.maricopa.gov/SuperiorCourt/TaxCourt/decisions.asp) TODO
+* **DONE** [Arkansas](http://opinions.aoc.arkansas.gov/WebLink8/Browse.aspx?startid=40626) - 
     * Titlecase used on judges field
     * xpath examples all use `@class=`
     * HTML Element converted to string
     * Assumes precedential
     * Court of Appeals merely points to different URL
-* [Arkansas Court of Appeals](http://opinions.aoc.arkansas.gov/weblink8/Browse.aspx?startid=39308) - **DONE**
+* **DONE** [Arkansas Court of Appeals](http://opinions.aoc.arkansas.gov/weblink8/Browse.aspx?startid=39308)
     * Extends ark.py
-* [California](http://www.courtinfo.ca.gov/cgi-bin/opinions-blank.cgi?Courts=S) - **DONE**
+* **DONE** [California](http://www.courtinfo.ca.gov/cgi-bin/opinions-blank.cgi?Courts=S)
     * RegEx used for case_names
     * Replaces abbreviation of 'People' in case_names
     * Handles multiple date formats
     * Assumes precedential
     * Courts of Appeal scrapers just add 'division' metadata
     * Separate page for non-precedential opinions assumes non-precedential
-* [California Court of Appeals w/various divisions](http://www.courtinfo.ca.gov/cgi-bin/opinions-blank.cgi?Courts=A) - **DONE**
-* Colorado - **DONE**
+* **DONE** [California Court of Appeals w/various divisions](http://www.courtinfo.ca.gov/cgi-bin/opinions-blank.cgi?Courts=A)
+* **DONE** Colorado
     * Court-provided pdf announcement difficult to work with
     * Contact in mid-2013 yielded no change
     * Need to use [state bar page](http://www.cobar.org/opinions/index.cfm?courtid=2)
     * State Bar page for [Court of Appeals](http://www.cobar.org/opinions/index.cfm?courtid=1) **TODO but HARD** (Check with Mike if you want to work on this one.)
-* [Connecticut](http://jud.state.ct.us/external/supapp/aro.htm#Supreme) - **DONE**
+* **DONE** [Connecticut](http://jud.state.ct.us/external/supapp/aro.htm#Supreme)
     * Daily page + annual archive TODO
     * Archive pages list multiple opinions under one date; see Alaska for example scraper.
-* [Delaware Supreme Court](http://courts.delaware.gov/opinions/list.aspx?ag=supreme%20court) - **DONE**
-* Delaware Lower Courts - **DONE**
-* [District of Columbia](http://www.dccourts.gov/internet/opinionlocator.jsf)  - **DONE**
-* [Florida](http://www.floridasupremecourt.org/decisions/opinions.shtml)  - **DONE**
+* **DONE** [Delaware Supreme Court](http://courts.delaware.gov/opinions/list.aspx?ag=supreme%20court)
+    * **DONE** Delaware Lower Courts
+* **DONE** [District of Columbia](http://www.dccourts.gov/internet/opinionlocator.jsf)
+* **DONE** [Florida](http://www.floridasupremecourt.org/decisions/opinions.shtml)
     * Lists multiple opinions under each date (see alaska)
     * Many opinions are accompanied by revised opinions or separate orders that are not hyperlinked with their case name. Somewhat similar to padding strategy in /federal/district/dcd could be used.
-* [Georgia](http://www.gasupreme.us/sc-op/index14.php)  - **DONE**
+* **DONE** [Georgia](http://www.gasupreme.us/sc-op/index14.php)  - 
     * Appears to be hand-written HTML with numerous mistakes that make accurate parsing a challenge.
 * [Georgia Appeals Court](http://www.gaappeals.us/docketdate/)
     * May require a POST, otherwise looks easy.
-* [Hawaii](http://www.courts.state.hi.us/opinions_and_orders/opinions/2013/) - **DONE**
-* [Hawaii Appellate](http://www.courts.state.hi.us/opinions_and_orders/opinions/%s/index.html) - **DONE**
-* Idaho - **DONE**
-    * [Idaho Civil](http://www.isc.idaho.gov/appeals-court/sccivil) - **DONE**
-    * [Idaho Criminal](http://www.isc.idaho.gov/appeals-court/sccriminal) - **DONE**
-    * [Idaho Court Appeals Civil](http://www.isc.idaho.gov/appeals-court/coacivil) - **DONE**
-    * [Idaho Court Appeals Criminal](http://www.isc.idaho.gov/appeals-court/coacriminal) - **DONE**
-    * [Idaho Unpublished](http://www.isc.idaho.gov/appeals-court/coaunpublished) - **DONE**
-* [Illinois Supreme](http://www.state.il.us/court/Opinions/recent_supreme.asp) - **DONE**
-* [Illinois Appeals](http://www.state.il.us/court/Opinions/recent_appellate.asp) - **DONE**
-* [Indiana Supreme](http://www.in.gov/judiciary/opinions/archsup.html) - **DONE**
-* [Iowa Supreme](http://www.iowacourts.gov/About_the_Courts/Supreme_Court/Supreme_Court_Opinions/index.asp)  - **DONE**
+* **DONE** [Hawaii](http://www.courts.state.hi.us/opinions_and_orders/opinions/2013/)
+* **DONE** [Hawaii Appellate](http://www.courts.state.hi.us/opinions_and_orders/opinions/%s/index.html)
+* **DONE** Idaho
+    * **DONE** [Idaho Civil](http://www.isc.idaho.gov/appeals-court/sccivil)
+    * **DONE** [Idaho Criminal](http://www.isc.idaho.gov/appeals-court/sccriminal)
+    * **DONE** [Idaho Court Appeals Civil](http://www.isc.idaho.gov/appeals-court/coacivil)
+    * **DONE** [Idaho Court Appeals Criminal](http://www.isc.idaho.gov/appeals-court/coacriminal) - 
+    * **DONE** [Idaho Unpublished](http://www.isc.idaho.gov/appeals-court/coaunpublished)
+* **DONE** [Illinois Supreme](http://www.state.il.us/court/Opinions/recent_supreme.asp)
+* **DONE** [Illinois Appeals](http://www.state.il.us/court/Opinions/recent_appellate.asp)
+* **DONE** [Indiana Supreme](http://www.in.gov/judiciary/opinions/archsup.html)
+* **DONE** [Iowa Supreme](http://www.iowacourts.gov/About_the_Courts/Supreme_Court/Supreme_Court_Opinions/index.asp)
     * Releases opinions on Fridays and makes a separate page for each release date.
-* [Iowa Appeals](http://www.iowacourts.gov/About_the_Courts/Court_of_Appeals/Court_of_Appeals_Opinions/index.asp)  - **DONE**
-* [Kansas Supreme and Appellate](http://www.kscourts.org/Cases-and-Opinions/opinions/default.asp)  - **DONE**
-* [Kentucky Supreme and Appellate](http://apps.courts.ky.gov/supreme/sc_opinions.shtm) - **DONE**
+* **DONE** [Iowa Appeals](http://www.iowacourts.gov/About_the_Courts/Court_of_Appeals/Court_of_Appeals_Opinions/index.asp)
+* **DONE** [Kansas Supreme and Appellate](http://www.kscourts.org/Cases-and-Opinions/opinions/default.asp)
+* **DONE** [Kentucky Supreme and Appellate](http://apps.courts.ky.gov/supreme/sc_opinions.shtm)
     * This uses the venerable dtsearch on the backend, which will return everything if you search for 'xfirstword'. Unfortunately, the name of the case is not included in this, making it nearly useless. Good news! You can get the case name from a separate system! 
-* [Louisiana](http://search.lasc.org/advanced_search.htm) - **DONE**
+* **DONE** [Louisiana](http://search.lasc.org/advanced_search.htm)
     * Only provides results by search query, but a complete result set can be found with the following query: "court OR louisiana OR facts OR page OR district OR circuit OR state OR see". Those are among the top non-stopwords in CourtListener
-* [Maine](http://www.courts.maine.gov/opinions_orders/supreme/publishedopinions.shtml) - **DONE** 
+* **DONE** [Maine](http://www.courts.maine.gov/opinions_orders/supreme/publishedopinions.shtml)
     * Backscrapers to 1997 possible, but errors in handwritten HTML requires attention
-* [Maryland](http://www.mdcourts.gov/cgi-bin/indexlist.pl?court=both&year=2014&order=bydate&submit=Submit) - **DONE**
-* [Maryland Court of Special Appeals](http://www.mdcourts.gov/cgi-bin/indexlist.pl?court=cosa&year=2014&order=bydate&submit=Submit) - ** DONE**
-* [Massachusetts](http://www.massreports.com/slipops/redirect.aspx?location=sjcopinions) - **DONE**
-* [Michigan](http://courts.mi.gov/opinions_orders/opinions_orders/Pages/default.aspx?SearchType=4&Status_Advanced=sct&FirstDate_Advanced=7%2f1%2f1996&LastDate_Advanced=3%2f1%2f2013) - **DONE**
-* Minnesota - **DONE**
+* **DONE** [Maryland](http://www.mdcourts.gov/cgi-bin/indexlist.pl?court=both&year=2014&order=bydate&submit=Submit)
+* **DONE** [Maryland Court of Special Appeals](http://www.mdcourts.gov/cgi-bin/indexlist.pl?court=cosa&year=2014&order=bydate&submit=Submit)
+* **DONE** [Massachusetts](http://www.massreports.com/slipops/redirect.aspx?location=sjcopinions)
+* **DONE** [Michigan](http://courts.mi.gov/opinions_orders/opinions_orders/Pages/default.aspx?SearchType=4&Status_Advanced=sct&FirstDate_Advanced=7%2f1%2f1996&LastDate_Advanced=3%2f1%2f2013)
+* **DONE** Minnesota - 
     * Source can be [this](http://mn.gov/lawlib/archive/index.html) or [this](http://www.mncourts.gov/?page=230) (research needed).
     * [Oral arg videos](http://www.tpt.org/courts/)
-* [Mississippi](http://courts.ms.gov/scripts/websiteX_cgi.exe/GetOpinion?Year=2014&Court=Supreme+Court&Submit=Submit) - **DONE**
+* **DONE** [Mississippi](http://courts.ms.gov/scripts/websiteX_cgi.exe/GetOpinion?Year=2014&Court=Supreme+Court&Submit=Submit)
     * Completed by Raymond Yee
     * Uses date-based URLs and beginning of year files.
-* Missouri - **DONE**
+* **DONE** Missouri - 
     * [Supreme Court](http://www.courts.mo.gov/page.jsp?id=12086&dist=Opinions%20Supreme&date=all&year=2013#all)
     * [Court of Appeals](http://www.courts.mo.gov/page.jsp?id=12086&dist=Opinions&date=all&year=2013#all)
     * Completed by Ben Cassidy
     * Uses date-based URLs
-* Montana - **DONE**
+* **DONE** Montana
     * Has extremely long URL. See file for details.
     * Completed by mlr
-* [Nebraska](http://supremecourt.ne.gov/sc/opinions/$DATE) - **DONE**
-* [Nebraska Court of Appeals](http://supremecourt.ne.gov/coa/opinions/2013-06-18) - **DONE**
-* [Nevada](http://www.nevadajudiciary.us/index.php/advance-opinions) **DONE**
-* [New Hampshire](http://www.courts.state.nh.us/supreme/opinions/2014/index.htm) - **DONE**
+* **DONE** [Nebraska](http://supremecourt.ne.gov/sc/opinions/$DATE)
+* **DONE** [Nebraska Court of Appeals](http://supremecourt.ne.gov/coa/opinions/2013-06-18)
+* **DONE** [Nevada](http://www.nevadajudiciary.us/index.php/advance-opinions)
+* **DONE** [New Hampshire](http://www.courts.state.nh.us/supreme/opinions/2014/index.htm)
     * Contains a fragment of code, but nothing to get excited about.
-* [New Jersey Published](http://www.judiciary.state.nj.us/opinions/index.htm) - **DONE**
+* **DONE** [New Jersey Published](http://www.judiciary.state.nj.us/opinions/index.htm)
     * Uses dynamic XPath queries to vary the scrapers for this and the NJ Super Ct scraper
 * New Jersey Unpublished
-* [New Jersey Super Court Appellate Division](http://www.judiciary.state.nj.us/opinions/index.htm) - **DONE**
-* [New Mexico](http://www.nmcompcomm.us/nmcases/NMSCSlip.aspx) - **DONE**
-* [New Mexico Court of Appeals](http://www.nmcompcomm.us/nmcases/NMARYear.aspx?db=car&y1=%s&y2=%) - **DONE**
-* [New York](http://www.courts.state.ny.us/ctapps/decisions.htm) - **DONE**
-* [North Carolina](http://appellate.nccourts.org/opinions/?c=sc&year=2014) - **DONE**
-* [North Dakota](http://www.ndcourts.gov/opinions/month/May2014.htm) - **DONE**
+* **DONE** [New Jersey Super Court Appellate Division](http://www.judiciary.state.nj.us/opinions/index.htm)
+* **DONE** [New Mexico](http://www.nmcompcomm.us/nmcases/NMSCSlip.aspx)
+* **DONE** [New Mexico Court of Appeals](http://www.nmcompcomm.us/nmcases/NMARYear.aspx?db=car&y1=%s&y2=%)
+* **DONE** [New York](http://www.courts.state.ny.us/ctapps/decisions.htm)
+* **DONE** [North Carolina](http://appellate.nccourts.org/opinions/?c=sc&year=2014)
+* **DONE** [North Dakota](http://www.ndcourts.gov/opinions/month/May2014.htm)
     * Shows how two example files can be used for extensive testing.
-* [North Dakota Court of Appeals](http://www.ndcourts.gov/opinions/month/May2014.htm) - **DONE**
-* [Ohio](http://www.sconet.state.oh.us/ROD/docs/default.asp?Page=1&Sort=docdecided%20DESC&PageSize=25&Source=0&iaFilter=2012&ColumnMask=669) - **DONE**
-* [Oklahoma](http://court-url.gov/some-path.html) - **DONE**
-* [Oregon](http://www.publications.ojd.state.or.us/Pages/OpinionsSC.aspx) - **DONE**
-* [Pennsylvania](http://www.pacourts.us/courts/supreme-court/court-opinions/) - **DONE**
-* [Rhode Island](http://www.courts.ri.gov/Courts/SupremeCourt/Opinions/Opinions%20%282012-2013%29.aspx) - **DONE**
-* [South Carolina](http://www.judicial.state.sc.us/opinions/indexSCPub.cfm?year=2014&month=06) - **DONE**
-* [South Dakota](http://www.sdjudicial.com/sc/scopinions.aspx) - **DONE**
-* [Tennessee](http://www.tsc.state.tn.us/courts/supreme-court/opinions) - **DONE**
-* [Tennessee Criminal Appellate Court](http://www.tsc.state.tn.us/courts/court-criminal-appeals/opinions) - **DONE**
-* [Tennessee Court of Appeals](http://www.tsc.state.tn.us/courts/court-appeals/opinions) - **DONE**
-* [Texas](http://www.search.txcourts.gov/Docket.aspx?coa=cossup&FullDate=5/24/2013) - **DONE**
-* Texas Appellate Divisions - **DONE**
-* [Utah](http://www.utcourts.gov/opinions/supopin/index.htm) - **DONE**
-* [Vermont](http://info.libraries.vermont.gov/supct/op.html) - **DONE**
-* [Virginia](http://www.courts.state.va.us/scndex.htm) - **DONE** 
-* [Virginia Court of Appeals](http://www.courts.state.va.us/wpcap.htm) - **DONE**
-* [Washington](http://www.courts.wa.gov/opinions/index.cfm?fa=opinions.processSearch) - **DONE**
+* **DONE** [North Dakota Court of Appeals](http://www.ndcourts.gov/opinions/month/May2014.htm)
+* **DONE** [Ohio](http://www.sconet.state.oh.us/ROD/docs/default.asp?Page=1&Sort=docdecided%20DESC&PageSize=25&Source=0&iaFilter=2012&ColumnMask=669)
+* **DONE** [Oklahoma](http://court-url.gov/some-path.html)
+* **DONE** [Oregon](http://www.publications.ojd.state.or.us/Pages/OpinionsSC.aspx)
+* **DONE** [Pennsylvania](http://www.pacourts.us/courts/supreme-court/court-opinions/)
+* **DONE** [Rhode Island](http://www.courts.ri.gov/Courts/SupremeCourt/Opinions/Opinions%20%282012-2013%29.aspx)
+* **DONE** [South Carolina](http://www.judicial.state.sc.us/opinions/indexSCPub.cfm?year=2014&month=06)
+* **DONE** [South Dakota](http://www.sdjudicial.com/sc/scopinions.aspx)
+* **DONE** [Tennessee](http://www.tsc.state.tn.us/courts/supreme-court/opinions)
+* **DONE** [Tennessee Criminal Appellate Court](http://www.tsc.state.tn.us/courts/court-criminal-appeals/opinions)
+* **DONE** [Tennessee Court of Appeals](http://www.tsc.state.tn.us/courts/court-appeals/opinions)
+* **DONE** [Texas](http://www.search.txcourts.gov/Docket.aspx?coa=cossup&FullDate=5/24/2013)
+    * **DONE** Texas Appellate Divisions
+* **DONE** [Utah](http://www.utcourts.gov/opinions/supopin/index.htm)
+* **DONE** [Vermont](http://info.libraries.vermont.gov/supct/op.html)
+* **DONE** [Virginia](http://www.courts.state.va.us/scndex.htm)
+* **DONE** [Virginia Court of Appeals](http://www.courts.state.va.us/wpcap.htm)
+* **DONE** [Washington](http://www.courts.wa.gov/opinions/index.cfm?fa=opinions.processSearch)
     * Link requires numerous parameters -- see file for details.
-* [Washington Court of Appeals](http://www.courts.wa.gov/opinions/index.cfm?fa=opinions.processSearch) - **DONE**
+* **DONE** [Washington Court of Appeals](http://www.courts.wa.gov/opinions/index.cfm?fa=opinions.processSearch)
     * Same URL as Wash, but with different parameters.
-* [West Virginia](http://www.courtswv.gov/supreme-court/opinions.html) - **DONE**
-* [Wisconsin](http://wicourts.gov/supreme/scopin.jsp?begin_date=01/01/2013&end_date=01/01/2014&SortBy=date) - **DONE**
-* [Wyoming](http://www.courts.state.wy.us/Opinions.aspx) - **DONE**
+* **DONE** [West Virginia](http://www.courtswv.gov/supreme-court/opinions.html)
+* **DONE** [Wisconsin](http://wicourts.gov/supreme/scopin.jsp?begin_date=01/01/2013&end_date=01/01/2014&SortBy=date)
+* **DONE** [Wyoming](http://www.courts.state.wy.us/Opinions.aspx)
 
 ## Status of U.S. Territories Courts
 * [American Samoa](http://www.asbar.org/archive/resources.htm)
