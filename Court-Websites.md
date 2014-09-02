@@ -20,11 +20,11 @@ This page is a wiki. Please feel free to edit it as you work.
 * [Patent Trial and Appeal Board](http://www.patentboardferret.com/decisions)
 * [U.S. GAO](http://www.gao.gov/legal/index.html)
 * [Merit Systems Protection Board (Precedential)](http://mspb.gov/decisions/precdec.htm) and [Non-precedential](http://mspb.gov/decisions/nonprecdec.htm) - **DONE**
-* [U.S. Court of Appeals for the Armed Forces](http://www.armfor.uscourts.gov/newcaaf/opinions.htm) **DONE**  
-**[U.S. Army Court of Criminal Appeals](https://www.jagcnet.army.mil/8525749F007224E4)
-**[U.S. Navy-Marine Corps Court of Criminal Appeals](http://www.jag.navy.mil/courts/opinion_archive.htm)
-**[U.S. Coast Guard Court of Criminal Appeals](http://www.uscg.mil/Legal/cca/Court_of_Criminal_Appeals_Opinions/Year2013/Year2013.asp)
-**[U.S. Air Force Court of Criminal Appeals](http://afcca.law.af.mil/content/opinions.php%3Ftabid=3.html)
+* [U.S. Court of Appeals for the Armed Forces](http://www.armfor.uscourts.gov/newcaaf/opinions.htm) **DONE**
+    * [U.S. Army Court of Criminal Appeals](https://www.jagcnet.army.mil/8525749F007224E4)
+    * [U.S. Navy-Marine Corps Court of Criminal Appeals](http://www.jag.navy.mil/courts/opinion_archive.htm)
+    * [U.S. Coast Guard Court of Criminal Appeals](http://www.uscg.mil/Legal/cca/Court_of_Criminal_Appeals_Opinions/Year2013/Year2013.asp)
+    * [U.S. Air Force Court of Criminal Appeals](http://afcca.law.af.mil/content/opinions.php%3Ftabid=3.html)
 * [Judicial Panel On Multidistrict Litigation](http://www.jpml.uscourts.gov/) (will need to use PACER as filing date not available otherwise)
 * [U.S. Court of Appeals for Veterans Claims](http://www.uscourts.cavc.gov/) **DONE** (except annual [zip files of opinions](http://www.uscourts.cavc.gov/research_court_cases/ArchivePanelJudgeDecisions.cfm) from 1989-1999 without metadata which are also available.)
 * [U.S. Court of Federal Claims](http://www.uscfc.uscourts.gov/) **DONE**
