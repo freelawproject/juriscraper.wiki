@@ -1,20 +1,34 @@
-This page keeps track of the progress of each court and its scraper. It is broken into three sections:
+This page keeps track of the progress of each court and its scrapers for various objects like opinions and oral arguments. It is broken into three sections:
 
  - Federal and Tribal Courts
  - State and Territorial Courts
  - Technique Notes
 
+In theory all courts with completed scrapers should be marked as **DONE**. Once in a while, something is out of sync. You can also see [the courts that have been deployed on CourtListener][1].
+
 This page is a wiki. Please feel free to edit it as you work.
 
 
-# Federal and Tribal Courts #
-## Federal District Courts ##
-* Most Federal District Courts are going to be handled by the WrittenOpinions report provided by PACER.
-* However, some District Courts have an opinions page that may be preferable or contain different material.
-* We'll list those here:
-* [District Court of D.C.](https://ecf.dcd.uscourts.gov/cgi-bin/Opinions.pl?2014) (2014 page; set up a year variable in main scraper)
-* [District Court of D.C.](https://ecf.dcd.uscourts.gov/cgi-bin/Opinions.pl?) (everything for backscraper)
-* Additional district courts can be found on [Brian's Wiki](http://people.ischool.berkeley.edu/~bcarver/mediawiki/index.php/Federal_District_Court_Opinions).
+# Federal and Tribal Courts
+## Federal Circuit Courts
+* **DONE** Opinion scrapers for all Federal Circuit Courts.
+* **DONE** Oral Argument scrapers for all (nine) Federal Circuit Courts that support it:
+    * **DONE** [1st Circuit](http://www.ca1.uscourts.gov/files/audio/audiorss.php): RSS files are in form: http://www.ca1.uscourts.gov/files/audio/##-####.mp3
+    * **IMPOSSIBLE** 2d Circuit: None that I can find.
+    * **DONE, EXCEPT BACKSCRAPER** [3rd Circuit](http://www.ca3.uscourts.gov/oralargument/ListArguments7.aspx): Last 7 days are listed. Files are in form: http://www.ca3.uscourts.gov/oralargument/audio/##-####PlaintiffvDefendant.wma
+        * Entire archive listed here: http://www.ca3.uscourts.gov/oralargument/ListArgumentsAll.aspx
+    * **DONE** 4th Circuit: [HTML](http://www.ca4.uscourts.gov/OAarchive/OAlist.asp), [RSS](http://pacer.ca4.uscourts.gov/calendar/OralArgumentAudioUpdates.rss)
+    * **DONE** [5th Circuit](http://www.ca5.uscourts.gov/OralArgumentRecordings.aspx): files are in form: http://www.ca5.uscourts.gov/OralArgRecordings/09/##-#####_M-D-YYYY.wma
+    * **IMPOSSIBLE** 6th Circuit: None that I can find.
+    * **DONE** [7th Circuit](http://www.ca7.uscourts.gov/fdocs/docs.fwx): Past week. Files are in form: http://www.ca7.uscourts.gov/fdocs/docs.fwx?submit=showbr&shofile=##-####_001.mp3
+    * **DONE** [8th Circuit](http://8cc-www.ca8.uscourts.gov/circ8rss.xml): Files are in form: http://8cc-www.ca8.uscourts.gov/OAaudio/2010/2/######.MP3 (case number w/o hyphen)
+    * **DONE** [9th Circuit](http://www.ca9.uscourts.gov/media/):  files are linked to in form: http://www.ca9.uscourts.gov/media/view_subpage.php?pk_id=0000005305 (random #?) and then on a subsequent page: http://www.ca9.uscourts.gov/datastore/media/2010/04/09/##-#####.wma 
+
+
+## Federal District Courts
+* Most Federal District Courts are going to be handled by the WrittenOpinions report provided by PACER. However, some District Courts have an opinions page that may be preferable or contain different material. We'll list those here:
+    * [District Court of D.C.](https://ecf.dcd.uscourts.gov/cgi-bin/Opinions.pl?2014) (2014 page; set up a year variable in main scraper)
+    * [District Court of D.C.](https://ecf.dcd.uscourts.gov/cgi-bin/Opinions.pl?) (everything for backscraper)
 
 ## Federal Courts of Special Jurisdiction
 * [Patent Trial and Appeal Board](http://www.patentboardferret.com/decisions)
@@ -226,3 +240,6 @@ This page is a wiki. Please feel free to edit it as you work.
     * [8th Circuit](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states/federal_appellate/ca8.py)
     * [U.S. Court of Federal Claims](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states/federal_special/uscfc.py)
     * [U.S. Court of Federal Claims (Vaccine) (unpublished)](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states/federal_special/uscfc_vaccine_u.py)
+
+
+[1]: https://www.courtlistener.com/coverage/#scraped-jurisdictions
