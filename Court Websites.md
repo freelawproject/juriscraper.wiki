@@ -56,7 +56,7 @@ This page is a wiki. Please feel free to edit it as you work.
 
 ## Administrative Boards
 * [Board of Patent Appeals and Interferences](http://www.uspto.gov/ip/boards/bpai/decisions/prec/index.jsp) (precedential)
-* *DONE** [Board of Veterans' Appeals](http://www.index.va.gov/search/va/bva.html)
+* **DONE** [Board of Veterans' Appeals](http://www.index.va.gov/search/va/bva.html)
 * **IN PROGRESS** [Board of Immigration Appeals](http://www.justice.gov/eoir/vll/intdec/lib_indecitnet.html)
 
 ## Tribal Courts
