@@ -27,8 +27,8 @@ This page is a wiki. Please feel free to edit it as you work.
 
 ## Federal District Courts
 * Most Federal District Courts are going to be handled by the WrittenOpinions report provided by PACER. However, some District Courts have an opinions page that may be preferable or contain different material. We'll list those here:
-    * [District Court of D.C.](https://ecf.dcd.uscourts.gov/cgi-bin/Opinions.pl?2014) (2014 page; set up a year variable in main scraper)
-    * [District Court of D.C.](https://ecf.dcd.uscourts.gov/cgi-bin/Opinions.pl?) (everything for backscraper)
+    * **DONE** [District Court of D.C.](https://ecf.dcd.uscourts.gov/cgi-bin/Opinions.pl?2014) (2014 page; set up a year variable in main scraper)
+    * **DONE** [District Court of D.C.](https://ecf.dcd.uscourts.gov/cgi-bin/Opinions.pl?) (everything for backscraper)
 
 ## Federal Courts of Special Jurisdiction
 * [Patent Trial and Appeal Board](http://www.patentboardferret.com/decisions)
