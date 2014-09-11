@@ -78,7 +78,7 @@ This page is a wiki. Please feel free to edit it as you work.
 * [Navy-Marine Corps Court of Criminal Appeals](http://www.jag.navy.mil/courts/opinion_archive.htm)
 * [U.S. Air Force Court of Criminal Appeals](http://afcca.law.af.mil/content/opinions.php%3Ftabid=3.html)
 * [Coast Guard Court of Criminal Appeals](http://www.uscg.mil/legal/cca/Court_of_Criminal_Appeals_Opinions/Court_of_Criminal_Appeals_Opinions.asp)
-* **IN PROGRESS** [Armed Services Board of Contract Appeals](http://www.asbca.mil/Decisions/decisions2014.html)
+* **DONE** [Armed Services Board of Contract Appeals](http://www.asbca.mil/Decisions/decisions2014.html)
 
 # State and Territorial Courts #
 ## State Appellate Courts ##
