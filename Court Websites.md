@@ -48,7 +48,7 @@ This page is a wiki. Please feel free to edit it as you work.
 
 
 ## Federal Bankruptcy Appellate Panels
-* **IMPOSSIBLE** [1st Cir. BAP](http://www.bap1.uscourts.gov/index.php?p=opnall) The only way to get date of opinion publication is to use their [search interface](http://www.bap1.uscourts.gov/index.php?p=opnsearch) and to ensure you get less than the max of 200 results, enter "96" "97" "98" ... "11" "12"... in the "Case number begins with" field. Unfortunately these searches do not create a stable URL.
+* **DOABLE, BUT HARD** [1st Cir. BAP](http://www.bap1.uscourts.gov/index.php?p=opnall) The only way to get date of opinion publication is to use their [search interface](http://www.bap1.uscourts.gov/index.php?p=opnsearch) and to ensure you get less than the max of 200 results, enter "96" "97" "98" ... "11" "12"... in the "Case number begins with" field. Unfortunately these searches do not create a stable URL. Just need a scraper that can submit search queries and this can be done.
 * **UNAVAILABLE** [8th Cir. BAP](http://www.mow.uscourts.gov/bankruptcy/opinions/bap.html) We already get these opinions from the regular 8th Cir. page, but they are not clearly designated as BAP opinions there. This link to the BAP court seems promising, but the latest case it has is from 2012. It appears we can't do any better with this.
 * **DONE** [9th Cir. BAP](http://www3.ce9.uscourts.gov/web/bap.nsf/by%20Date?OpenView) Seems their new opinions are (also?) on [this part of the ca9 site](http://www.ca9.uscourts.gov/bap/). 
 * **DONE** [10th Cir. BAP](http://www.bap10.uscourts.gov/decisions.php) (poor metadata; only lists case number, does not provide case name or date; they do have a [plain text file](http://www.bap10.uscourts.gov/opinions/new/files.bbs) that appears to provide this metadata for at least the most recent case, maybe the most recent week, not clear, and by surfing directories one could get a "modified date" that is probably the opinion date, but who knows, and even then you'd still have no case name.)
@@ -151,8 +151,9 @@ This page is a wiki. Please feel free to edit it as you work.
     * Releases opinions on Fridays and makes a separate page for each release date.
 * **DONE** [Iowa Appeals](http://www.iowacourts.gov/About_the_Courts/Court_of_Appeals/Court_of_Appeals_Opinions/index.asp)
 * **DONE** [Kansas Supreme and Appellate](http://www.kscourts.org/Cases-and-Opinions/opinions/default.asp)
-* **DONE** [Kentucky Supreme and Appellate](http://apps.courts.ky.gov/supreme/sc_opinions.shtm)
+* **DONE** [Kentucky Supreme](http://apps.courts.ky.gov/supreme/sc_opinions.shtm)
     * This uses the venerable dtsearch on the backend, which will return everything if you search for 'xfirstword'. Unfortunately, the name of the case is not included in this, making it nearly useless. Good news! You can get the case name from a separate system! 
+    * Kentucky App. Ct. **TODO**
 * **DONE** [Louisiana](http://search.lasc.org/advanced_search.htm)
     * Only provides results by search query, but a complete result set can be found with the following query: "court OR louisiana OR facts OR page OR district OR circuit OR state OR see". Those are among the top non-stopwords in CourtListener
 * **DONE** [Maine](http://www.courts.maine.gov/opinions_orders/supreme/publishedopinions.shtml)
@@ -161,12 +162,14 @@ This page is a wiki. Please feel free to edit it as you work.
 * **DONE** [Maryland Court of Special Appeals](http://www.mdcourts.gov/cgi-bin/indexlist.pl?court=cosa&year=2014&order=bydate&submit=Submit)
 * **DONE** [Massachusetts](http://www.massreports.com/slipops/redirect.aspx?location=sjcopinions)
 * **DONE** [Michigan](http://courts.mi.gov/opinions_orders/opinions_orders/Pages/default.aspx?SearchType=4&Status_Advanced=sct&FirstDate_Advanced=7%2f1%2f1996&LastDate_Advanced=3%2f1%2f2013)
+    * [Mich. App. Ct.](http://courts.mi.gov/opinions_orders/opinions_orders/pages/default.aspx?SearchType=4&Author_Advanced=&PanelMember_Advanced=&CaseNature_Advanced=0&LowerCourt_Advanced=0&Status_Advanced=coa) **TODO**
 * **DONE** Minnesota - 
     * Source can be [this](http://mn.gov/lawlib/archive/index.html) or [this](http://www.mncourts.gov/?page=230) (research needed).
     * [Oral arg videos](http://www.tpt.org/courts/)
 * **DONE** [Mississippi](http://courts.ms.gov/scripts/websiteX_cgi.exe/GetOpinion?Year=2014&Court=Supreme+Court&Submit=Submit)
     * Completed by Raymond Yee
     * Uses date-based URLs and beginning of year files.
+    * Mississippi Ct. App. **TODO**
 * **DONE** Missouri - 
     * [Supreme Court](http://www.courts.mo.gov/page.jsp?id=12086&dist=Opinions%20Supreme&date=all&year=2013#all)
     * [Court of Appeals](http://www.courts.mo.gov/page.jsp?id=12086&dist=Opinions&date=all&year=2013#all)
@@ -196,9 +199,11 @@ This page is a wiki. Please feel free to edit it as you work.
 * **DONE** [Ohio](http://www.sconet.state.oh.us/ROD/docs/default.asp?Page=1&Sort=docdecided%20DESC&PageSize=25&Source=0&iaFilter=2012&ColumnMask=669)
 * **DONE** [Oklahoma](http://court-url.gov/some-path.html)
 * **DONE** [Oregon](http://www.publications.ojd.state.or.us/Pages/OpinionsSC.aspx)
+    * [Oregon Ct. App.](http://www.publications.ojd.state.or.us/Pages/OpinionsCOA.aspx) **TODO**
 * **DONE** [Pennsylvania](http://www.pacourts.us/courts/supreme-court/court-opinions/)
 * **DONE** [Rhode Island](http://www.courts.ri.gov/Courts/SupremeCourt/Opinions/Opinions%20%282012-2013%29.aspx)
 * **DONE** [South Carolina](http://www.judicial.state.sc.us/opinions/indexSCPub.cfm?year=2014&month=06)
+    * [South Carolina Ct. App.](http://www.judicial.state.sc.us/opinions/indexCOAPub.cfm) **TODO**
 * **DONE** [South Dakota](http://www.sdjudicial.com/sc/scopinions.aspx)
 * **DONE** [Tennessee](http://www.tsc.state.tn.us/courts/supreme-court/opinions)
 * **DONE** [Tennessee Criminal Appellate Court](http://www.tsc.state.tn.us/courts/court-criminal-appeals/opinions)
@@ -206,6 +211,7 @@ This page is a wiki. Please feel free to edit it as you work.
 * **DONE** [Texas](http://www.search.txcourts.gov/Docket.aspx?coa=cossup&FullDate=5/24/2013)
     * **DONE** Texas Appellate Divisions
 * **DONE** [Utah](http://www.utcourts.gov/opinions/supopin/index.htm)
+    * [Utah Ct. App.](http://www.utcourts.gov/opinions/appopin/index.htm) **TODO**
 * **DONE** [Vermont](http://info.libraries.vermont.gov/supct/op.html)
 * **DONE** [Virginia](http://www.courts.state.va.us/scndex.htm)
 * **DONE** [Virginia Court of Appeals](http://www.courts.state.va.us/wpcap.htm)
@@ -215,6 +221,7 @@ This page is a wiki. Please feel free to edit it as you work.
     * Same URL as Wash, but with different parameters.
 * **DONE** [West Virginia](http://www.courtswv.gov/supreme-court/opinions.html)
 * **DONE** [Wisconsin](http://wicourts.gov/supreme/scopin.jsp?begin_date=01/01/2013&end_date=01/01/2014&SortBy=date)
+    * Wisconsin Ct. App. **TODO**
 * **DONE** [Wyoming](http://www.courts.state.wy.us/Opinions.aspx)
 
 ## Status of U.S. Territories Courts
