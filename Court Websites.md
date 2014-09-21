@@ -162,7 +162,7 @@ This page is a wiki. Please feel free to edit it as you work.
 * **DONE** [Maryland Court of Special Appeals](http://www.mdcourts.gov/cgi-bin/indexlist.pl?court=cosa&year=2014&order=bydate&submit=Submit)
 * **DONE** [Massachusetts](http://www.massreports.com/slipops/redirect.aspx?location=sjcopinions)
 * **DONE** [Michigan](http://courts.mi.gov/opinions_orders/opinions_orders/Pages/default.aspx?SearchType=4&Status_Advanced=sct&FirstDate_Advanced=7%2f1%2f1996&LastDate_Advanced=3%2f1%2f2013)
-    * [Mich. App. Ct.](http://courts.mi.gov/opinions_orders/opinions_orders/pages/default.aspx?SearchType=4&Author_Advanced=&PanelMember_Advanced=&CaseNature_Advanced=0&LowerCourt_Advanced=0&Status_Advanced=coa) **TODO**
+    * **DONE** [Mich. App. Ct.](http://courts.mi.gov/opinions_orders/opinions_orders/pages/default.aspx?SearchType=4&Author_Advanced=&PanelMember_Advanced=&CaseNature_Advanced=0&LowerCourt_Advanced=0&Status_Advanced=coa) 
 * **DONE** Minnesota - 
     * Source can be [this](http://mn.gov/lawlib/archive/index.html) or [this](http://www.mncourts.gov/?page=230) (research needed).
     * [Oral arg videos](http://www.tpt.org/courts/)
