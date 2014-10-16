@@ -238,6 +238,7 @@ This page is a wiki. Please feel free to edit it as you work.
     * [Supreme Court](http://www.state.il.us/court/Media/On_Demand.asp) Audio and Video
     * [Illinois Ct. App.](http://www.state.il.us/court/Media/Appellate/) All 5 Districts + Workers Comp.
  * [Nebraska](https://supremecourt.nebraska.gov/sc/archive/2014-10)
+ * [Tennessee](http://www.tncourts.gov/courts/supreme-court/oral-arguments) Supreme, Ct. App., Ct. Crim. App., & Workers Comp. (No direct audio link; uses javascript or something)
 
 ## Status of U.S. Territories Courts
 ### Opinions
