@@ -231,6 +231,7 @@ This page is a wiki. Please feel free to edit it as you work.
     * **DONE** [9th Circuit](http://www.ca9.uscourts.gov/media/):  files are linked to in form: http://www.ca9.uscourts.gov/media/view_subpage.php?pk_id=0000005305 (random #?) and then on a subsequent page: http://www.ca9.uscourts.gov/datastore/media/2010/04/09/##-#####.wma 
 
 ## States
+ * [Hawaii](http://www.courts.state.hi.us/courts/oral_arguments/recordings_archive.html) Have to follow link to get to page with audio file link.
  * Illinois
     * [Supreme Court](http://www.state.il.us/court/Media/On_Demand.asp) Audio and Video
     * [Illinois Ct. App.](http://www.state.il.us/court/Media/Appellate/) All 5 Districts + Workers Comp.
