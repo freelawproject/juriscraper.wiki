@@ -1,4 +1,4 @@
-This page keeps track of the progress of each court and its scrapers for various objects like opinions and oral arguments. It is broken into three sections:
+This page keeps track of the progress of each court and its scrapers for various objects like opinions and oral argument audio files. It is broken into three main sections:
 
  - Federal and Tribal Courts
  - State and Territorial Courts
@@ -11,7 +11,10 @@ This page is a wiki. Please feel free to edit it as you work.
 
 # Federal and Tribal Courts
 ## Federal Circuit Courts
+### Opinions
 * **DONE** Opinion scrapers for all Federal Circuit Courts.
+
+### Oral Argument Audio Files
 * **DONE** Oral Argument scrapers for all (nine) Federal Circuit Courts that support it:
     * **DONE** [1st Circuit](http://www.ca1.uscourts.gov/files/audio/audiorss.php): RSS files are in form: http://www.ca1.uscourts.gov/files/audio/##-####.mp3
     * **IMPOSSIBLE** 2d Circuit: None that I can find.
@@ -26,11 +29,13 @@ This page is a wiki. Please feel free to edit it as you work.
 
 
 ## Federal District Courts
+### Opinions
 * Most Federal District Courts are going to be handled by the WrittenOpinions report provided by PACER. However, some District Courts have an opinions page that may be preferable or contain different material. We'll list those here:
     * **DONE** [District Court of D.C.](https://ecf.dcd.uscourts.gov/cgi-bin/Opinions.pl?2014) (2014 page; set up a year variable in main scraper)
     * **DONE** [District Court of D.C.](https://ecf.dcd.uscourts.gov/cgi-bin/Opinions.pl?) (everything for backscraper)
 
 ## Federal Courts of Special Jurisdiction
+### Opinions
 * [Patent Trial and Appeal Board](http://www.patentboardferret.com/decisions)
 * [U.S. GAO](http://www.gao.gov/legal/index.html)
 * **DONE** [Merit Systems Protection Board (Precedential)](http://mspb.gov/decisions/precdec.htm) and [Non-precedential](http://mspb.gov/decisions/nonprecdec.htm)
@@ -48,6 +53,7 @@ This page is a wiki. Please feel free to edit it as you work.
 
 
 ## Federal Bankruptcy Appellate Panels
+### Opinions
 * **DOABLE, BUT HARD** [1st Cir. BAP](http://www.bap1.uscourts.gov/index.php?p=opnall) The only way to get date of opinion publication is to use their [search interface](http://www.bap1.uscourts.gov/index.php?p=opnsearch) and to ensure you get less than the max of 200 results, enter "96" "97" "98" ... "11" "12"... in the "Case number begins with" field. Unfortunately these searches do not create a stable URL. Just need a scraper that can submit search queries and this can be done.
 * **UNAVAILABLE** [8th Cir. BAP](http://www.mow.uscourts.gov/bankruptcy/opinions/bap.html) We already get these opinions from the regular 8th Cir. page, but they are not clearly designated as BAP opinions there. This link to the BAP court seems promising, but the latest case it has is from 2012. It appears we can't do any better with this.
 * **DONE** [9th Cir. BAP](http://www3.ce9.uscourts.gov/web/bap.nsf/by%20Date?OpenView) Seems their new opinions are (also?) on [this part of the ca9 site](http://www.ca9.uscourts.gov/bap/). 
@@ -55,11 +61,13 @@ This page is a wiki. Please feel free to edit it as you work.
 
 
 ## Administrative Boards
+### Opinions
 * [Board of Patent Appeals and Interferences](http://www.uspto.gov/ip/boards/bpai/decisions/prec/index.jsp) (precedential)
 * **DONE** [Board of Veterans' Appeals](http://www.index.va.gov/search/va/bva.html)
 * **IN PROGRESS** [Board of Immigration Appeals](http://www.justice.gov/eoir/vll/intdec/lib_indecitnet.html)
 
 ## Tribal Courts
+### Opinions
 * [Assiniboine & Sioux](http://indianlaw.mt.gov/fortpeck/decisions/default.mcpx) Montana Law Library (not sure if updated or historical only)
 * [Cherokee Nation](http://www.cherokeecourts.org/SupremeCourt/SupremeCourtCaseInformationandOpinions.aspx) Multiple pages appears to cover decades of Judicial Appeals Tribunal and Supreme Court Opinions 
 * [Confederated Salish & Kootenai](http://indianlaw.mt.gov/salishkootenai/decisions/default.mcpx) Montana Law Library (not sure if updated or historical only)
@@ -73,7 +81,8 @@ This page is a wiki. Please feel free to edit it as you work.
 * [Tribal Court Clearinghouse](http://www.picosearch.com/cgi-bin/ts.pl?keyword=&go.x=0&go.y=0&index=130686&calln=2&query=court&opt=ANY) (2700+ opinions can be found searching for 'court')
 * more...
 
-## Military Court
+## Military Courts
+### Opinions
 * [U.S. Army Court of Criminal Appeals](https://www.jagcnet.army.mil/ACCAOpinions#) (Opinions, Memorandum Opinions, and Summary Dispositions)
 * **DONE** [Navy-Marine Corps Court of Criminal Appeals](http://www.jag.navy.mil/courts/opinion_archive.htm)
 * **DONE** [U.S. Air Force Court of Criminal Appeals](http://afcca.law.af.mil/content/opinions.php%3Ftabid=3.html)
@@ -86,7 +95,7 @@ This page is a wiki. Please feel free to edit it as you work.
 * [Another good list of links](http://www.ncsc.org/Information-and-Resources/Browse-by-State/State-Court-Websites.aspx)
 
 ## Status of State Courts ##
-
+### Opinions
 * **DONE** Alabama 
 * **DONE** [Alaska](http://www.courtrecords.alaska.gov/webdocs/opinions/sp.htm)
     * xpath examples of child, descendant, following-sibling
@@ -224,7 +233,14 @@ This page is a wiki. Please feel free to edit it as you work.
     * Wisconsin Ct. App. **TODO**
 * **DONE** [Wyoming](http://www.courts.state.wy.us/Opinions.aspx)
 
+### Oral Argument Audio Files
+ * Illinois
+    * [Supreme Court](http://www.state.il.us/court/Media/On_Demand.asp) Audio and Video
+    * [Illinois Ct. App.](http://www.state.il.us/court/Media/Appellate/) All 5 Districts + Workers Comp.
+ * [Nebraska](https://supremecourt.nebraska.gov/sc/archive/2014-10)
+
 ## Status of U.S. Territories Courts
+### Opinions
 * [American Samoa](http://www.asbar.org/archive/resources.htm)
 * [Guam](http://www.guamsupremecourt.com/Opinions/opinions.html) Backscrapers to 1996 possible.
 * Northern Marianas Islands
