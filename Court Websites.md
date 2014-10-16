@@ -1,41 +1,20 @@
-This page keeps track of the progress of each court and its scrapers for various objects like opinions and oral argument audio files. It is broken into three main sections:
-
- - Federal and Tribal Courts
- - State and Territorial Courts
- - Technique Notes
+This page keeps track of the progress of each court and its scrapers for various objects like opinions and oral argument audio files. Opinion scrapers are listed first, oral argument audio file scrapers are next, and then some scraping techniques are listed at the end. 
 
 In theory all courts with completed scrapers should be marked as **DONE**. Once in a while, something is out of sync. You can also see [the courts that have been deployed on CourtListener][1].
 
 This page is a wiki. Please feel free to edit it as you work.
 
-
-# Federal and Tribal Courts
-## Federal Circuit Courts
-### Opinions
+# Opinions
+## Federal and Tribal Courts
+### Federal Circuit Courts
 * **DONE** Opinion scrapers for all Federal Circuit Courts.
 
-### Oral Argument Audio Files
-* **DONE** Oral Argument scrapers for all (nine) Federal Circuit Courts that support it:
-    * **DONE** [1st Circuit](http://www.ca1.uscourts.gov/files/audio/audiorss.php): RSS files are in form: http://www.ca1.uscourts.gov/files/audio/##-####.mp3
-    * **IMPOSSIBLE** 2d Circuit: None that I can find.
-    * **DONE, EXCEPT BACKSCRAPER** [3rd Circuit](http://www.ca3.uscourts.gov/oralargument/ListArguments7.aspx): Last 7 days are listed. Files are in form: http://www.ca3.uscourts.gov/oralargument/audio/##-####PlaintiffvDefendant.wma
-        * Entire archive listed here: http://www.ca3.uscourts.gov/oralargument/ListArgumentsAll.aspx
-    * **DONE** 4th Circuit: [HTML](http://www.ca4.uscourts.gov/OAarchive/OAlist.asp), [RSS](http://pacer.ca4.uscourts.gov/calendar/OralArgumentAudioUpdates.rss)
-    * **DONE** [5th Circuit](http://www.ca5.uscourts.gov/OralArgumentRecordings.aspx): files are in form: http://www.ca5.uscourts.gov/OralArgRecordings/09/##-#####_M-D-YYYY.wma
-    * **IMPOSSIBLE** 6th Circuit: None that I can find.
-    * **DONE** [7th Circuit](http://www.ca7.uscourts.gov/fdocs/docs.fwx): Past week. Files are in form: http://www.ca7.uscourts.gov/fdocs/docs.fwx?submit=showbr&shofile=##-####_001.mp3
-    * **DONE** [8th Circuit](http://8cc-www.ca8.uscourts.gov/circ8rss.xml): Files are in form: http://8cc-www.ca8.uscourts.gov/OAaudio/2010/2/######.MP3 (case number w/o hyphen)
-    * **DONE** [9th Circuit](http://www.ca9.uscourts.gov/media/):  files are linked to in form: http://www.ca9.uscourts.gov/media/view_subpage.php?pk_id=0000005305 (random #?) and then on a subsequent page: http://www.ca9.uscourts.gov/datastore/media/2010/04/09/##-#####.wma 
-
-
 ## Federal District Courts
-### Opinions
 * Most Federal District Courts are going to be handled by the WrittenOpinions report provided by PACER. However, some District Courts have an opinions page that may be preferable or contain different material. We'll list those here:
     * **DONE** [District Court of D.C.](https://ecf.dcd.uscourts.gov/cgi-bin/Opinions.pl?2014) (2014 page; set up a year variable in main scraper)
     * **DONE** [District Court of D.C.](https://ecf.dcd.uscourts.gov/cgi-bin/Opinions.pl?) (everything for backscraper)
 
 ## Federal Courts of Special Jurisdiction
-### Opinions
 * [Patent Trial and Appeal Board](http://www.patentboardferret.com/decisions)
 * [U.S. GAO](http://www.gao.gov/legal/index.html)
 * **DONE** [Merit Systems Protection Board (Precedential)](http://mspb.gov/decisions/precdec.htm) and [Non-precedential](http://mspb.gov/decisions/nonprecdec.htm)
@@ -51,23 +30,18 @@ This page is a wiki. Please feel free to edit it as you work.
 * **DONE** [U.S. Court of International Trade](http://www.cit.uscourts.gov/)
 * **DONE** [U.S. Tax Court](http://www.ustaxcourt.gov/)
 
-
 ## Federal Bankruptcy Appellate Panels
-### Opinions
 * **DOABLE, BUT HARD** [1st Cir. BAP](http://www.bap1.uscourts.gov/index.php?p=opnall) The only way to get date of opinion publication is to use their [search interface](http://www.bap1.uscourts.gov/index.php?p=opnsearch) and to ensure you get less than the max of 200 results, enter "96" "97" "98" ... "11" "12"... in the "Case number begins with" field. Unfortunately these searches do not create a stable URL. Just need a scraper that can submit search queries and this can be done.
 * **UNAVAILABLE** [8th Cir. BAP](http://www.mow.uscourts.gov/bankruptcy/opinions/bap.html) We already get these opinions from the regular 8th Cir. page, but they are not clearly designated as BAP opinions there. This link to the BAP court seems promising, but the latest case it has is from 2012. It appears we can't do any better with this.
 * **DONE** [9th Cir. BAP](http://www3.ce9.uscourts.gov/web/bap.nsf/by%20Date?OpenView) Seems their new opinions are (also?) on [this part of the ca9 site](http://www.ca9.uscourts.gov/bap/). 
 * **DONE** [10th Cir. BAP](http://www.bap10.uscourts.gov/decisions.php) (poor metadata; only lists case number, does not provide case name or date; they do have a [plain text file](http://www.bap10.uscourts.gov/opinions/new/files.bbs) that appears to provide this metadata for at least the most recent case, maybe the most recent week, not clear, and by surfing directories one could get a "modified date" that is probably the opinion date, but who knows, and even then you'd still have no case name.)
 
-
 ## Administrative Boards
-### Opinions
 * [Board of Patent Appeals and Interferences](http://www.uspto.gov/ip/boards/bpai/decisions/prec/index.jsp) (precedential)
 * **DONE** [Board of Veterans' Appeals](http://www.index.va.gov/search/va/bva.html)
 * **IN PROGRESS** [Board of Immigration Appeals](http://www.justice.gov/eoir/vll/intdec/lib_indecitnet.html)
 
 ## Tribal Courts
-### Opinions
 * [Assiniboine & Sioux](http://indianlaw.mt.gov/fortpeck/decisions/default.mcpx) Montana Law Library (not sure if updated or historical only)
 * [Cherokee Nation](http://www.cherokeecourts.org/SupremeCourt/SupremeCourtCaseInformationandOpinions.aspx) Multiple pages appears to cover decades of Judicial Appeals Tribunal and Supreme Court Opinions 
 * [Confederated Salish & Kootenai](http://indianlaw.mt.gov/salishkootenai/decisions/default.mcpx) Montana Law Library (not sure if updated or historical only)
@@ -82,7 +56,6 @@ This page is a wiki. Please feel free to edit it as you work.
 * more...
 
 ## Military Courts
-### Opinions
 * [U.S. Army Court of Criminal Appeals](https://www.jagcnet.army.mil/ACCAOpinions#) (Opinions, Memorandum Opinions, and Summary Dispositions)
 * **DONE** [Navy-Marine Corps Court of Criminal Appeals](http://www.jag.navy.mil/courts/opinion_archive.htm)
 * **DONE** [U.S. Air Force Court of Criminal Appeals](http://afcca.law.af.mil/content/opinions.php%3Ftabid=3.html)
@@ -95,7 +68,6 @@ This page is a wiki. Please feel free to edit it as you work.
 * [Another good list of links](http://www.ncsc.org/Information-and-Resources/Browse-by-State/State-Court-Websites.aspx)
 
 ## Status of State Courts ##
-### Opinions
 * **DONE** Alabama 
 * **DONE** [Alaska](http://www.courtrecords.alaska.gov/webdocs/opinions/sp.htm)
     * xpath examples of child, descendant, following-sibling
@@ -233,16 +205,7 @@ This page is a wiki. Please feel free to edit it as you work.
     * Wisconsin Ct. App. **TODO**
 * **DONE** [Wyoming](http://www.courts.state.wy.us/Opinions.aspx)
 
-### Oral Argument Audio Files
- * Illinois
-    * [Supreme Court](http://www.state.il.us/court/Media/On_Demand.asp) Audio and Video
-    * [Illinois Ct. App.](http://www.state.il.us/court/Media/Appellate/) All 5 Districts + Workers Comp.
- * [Kansas](http://www.kscourts.org/kansas-courts/supreme-court/archived-arguments.asp) (No direct audio link; uses javascript or something)
- * [Nebraska](https://supremecourt.nebraska.gov/sc/archive/2014-10)
- * [Tennessee](http://www.tncourts.gov/courts/supreme-court/oral-arguments) Supreme, Ct. App., Ct. Crim. App., & Workers Comp. (No direct audio link; uses javascript or something)
-
 ## Status of U.S. Territories Courts
-### Opinions
 * [American Samoa](http://www.asbar.org/archive/resources.htm)
 * [Guam](http://www.guamsupremecourt.com/Opinions/opinions.html) Backscrapers to 1996 possible.
 * Northern Marianas Islands
@@ -251,6 +214,29 @@ This page is a wiki. Please feel free to edit it as you work.
 * [Puerto Rico](http://www.ramajudicial.pr/RSS/opiniones.xml) (en espanol)
 * [U.S. Virgin Islands](http://www.visupremecourt.org/Opinions/Published_Opinions/2014_Published_Opinions/) Backscrapers to 2007 possible. Unpublished opinions also available.
      * [U.S. Virgin Islands Superior Court](http://www.visuperiorcourt.org/opinions/opinions.aspx)
+
+# Oral Argument Audio Files
+## Federal and Tribal Courts
+### Federal Circuit Courts 
+* **DONE** Oral Argument scrapers for all (nine) Federal Circuit Courts that support it:
+    * **DONE** [1st Circuit](http://www.ca1.uscourts.gov/files/audio/audiorss.php): RSS files are in form: http://www.ca1.uscourts.gov/files/audio/##-####.mp3
+    * **IMPOSSIBLE** 2d Circuit: None that I can find.
+    * **DONE, EXCEPT BACKSCRAPER** [3rd Circuit](http://www.ca3.uscourts.gov/oralargument/ListArguments7.aspx): Last 7 days are listed. Files are in form: http://www.ca3.uscourts.gov/oralargument/audio/##-####PlaintiffvDefendant.wma
+        * Entire archive listed here: http://www.ca3.uscourts.gov/oralargument/ListArgumentsAll.aspx
+    * **DONE** 4th Circuit: [HTML](http://www.ca4.uscourts.gov/OAarchive/OAlist.asp), [RSS](http://pacer.ca4.uscourts.gov/calendar/OralArgumentAudioUpdates.rss)
+    * **DONE** [5th Circuit](http://www.ca5.uscourts.gov/OralArgumentRecordings.aspx): files are in form: http://www.ca5.uscourts.gov/OralArgRecordings/09/##-#####_M-D-YYYY.wma
+    * **IMPOSSIBLE** 6th Circuit: None that I can find.
+    * **DONE** [7th Circuit](http://www.ca7.uscourts.gov/fdocs/docs.fwx): Past week. Files are in form: http://www.ca7.uscourts.gov/fdocs/docs.fwx?submit=showbr&shofile=##-####_001.mp3
+    * **DONE** [8th Circuit](http://8cc-www.ca8.uscourts.gov/circ8rss.xml): Files are in form: http://8cc-www.ca8.uscourts.gov/OAaudio/2010/2/######.MP3 (case number w/o hyphen)
+    * **DONE** [9th Circuit](http://www.ca9.uscourts.gov/media/):  files are linked to in form: http://www.ca9.uscourts.gov/media/view_subpage.php?pk_id=0000005305 (random #?) and then on a subsequent page: http://www.ca9.uscourts.gov/datastore/media/2010/04/09/##-#####.wma 
+
+## States
+ * Illinois
+    * [Supreme Court](http://www.state.il.us/court/Media/On_Demand.asp) Audio and Video
+    * [Illinois Ct. App.](http://www.state.il.us/court/Media/Appellate/) All 5 Districts + Workers Comp.
+ * [Kansas](http://www.kscourts.org/kansas-courts/supreme-court/archived-arguments.asp) (No direct audio link; uses javascript or something)
+ * [Nebraska](https://supremecourt.nebraska.gov/sc/archive/2014-10)
+ * [Tennessee](http://www.tncourts.gov/courts/supreme-court/oral-arguments) Supreme, Ct. App., Ct. Crim. App., & Workers Comp. (No direct audio link; uses javascript or something)
 
 # By Technique #
 
