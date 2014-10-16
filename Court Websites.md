@@ -237,6 +237,7 @@ This page is a wiki. Please feel free to edit it as you work.
  * [Kansas](http://www.kscourts.org/kansas-courts/supreme-court/archived-arguments.asp) (No direct audio link; uses javascript or something)
  * [Nebraska](https://supremecourt.nebraska.gov/sc/archive/2014-10)
  * [Tennessee](http://www.tncourts.gov/courts/supreme-court/oral-arguments) Supreme, Ct. App., Ct. Crim. App., & Workers Comp. (No direct audio link; uses javascript or something)
+ * [Utah](https://www.utcourts.gov/courts/sup/streams/) Seems like "Session" files may be redundant. Check.
 
 # By Technique #
 
