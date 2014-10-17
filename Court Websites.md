@@ -235,10 +235,12 @@ A good [list of links from NCSC is here](http://www.ncsc.org/Topics/Appellate/Ap
  * Colorado
     * [Supreme Court](http://www.courts.state.co.us/Courts/Supreme_Court/Oral_Arguments/Index.cfm) Straightforward
     * [Court of Appeals](http://www.courts.state.co.us/Courts/Court_of_Appeals/Oral_Arguments/Index.cfm) Same format.
+ * [Delaware](http://courts.delaware.gov/supreme/audioargs.stm) (Video seems preferred in 2014)
  * [Hawaii](http://www.courts.state.hi.us/courts/oral_arguments/recordings_archive.html) Have to follow link to get to page with audio file link.
  * Illinois
     * [Supreme Court](http://www.state.il.us/court/Media/On_Demand.asp) Audio and Video
     * [Illinois Ct. App.](http://www.state.il.us/court/Media/Appellate/) All 5 Districts + Workers Comp.
+ * [Indiana](https://mycourts.in.gov/arguments/) Supreme, Appeals, and Tax. Video too. Must follow link to individual case page.
  * [Kansas](http://www.kscourts.org/kansas-courts/supreme-court/archived-arguments.asp) (No direct audio link; uses javascript or something)
  * [Missouri](http://www.courts.mo.gov/page.jsp?id=1977) Each day has its own "Cases Scheduled" link.
  * [Nebraska](https://supremecourt.nebraska.gov/sc/archive/2014-10)
