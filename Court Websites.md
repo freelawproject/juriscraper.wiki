@@ -242,7 +242,7 @@ A good [list of links from NCSC is here](http://www.ncsc.org/Topics/Appellate/Ap
     * [Illinois Ct. App.](http://www.state.il.us/court/Media/Appellate/) All 5 Districts + Workers Comp.
  * [Indiana](https://mycourts.in.gov/arguments/) Supreme, Appeals, and Tax. Video too. Must follow link to individual case page.
  * [Kansas](http://www.kscourts.org/kansas-courts/supreme-court/archived-arguments.asp) (No direct audio link; uses javascript or something)
- * [Maryland](http://www.courts.state.md.us/coappeals/webcasts/webcastarchive.html) Easiest one I've seen.
+ * [Maryland](http://www.courts.state.md.us/coappeals/webcasts/webcastarchive.html) **DONE**
  * [Massachusetts](http://www2.suffolk.edu/sjc/) Videos
  * [Michigan](http://courts.mi.gov/Courts/MichiganSupremeCourt/oral-arguments/Pages/default.aspx) Click-through for each
  * [Missouri](http://www.courts.mo.gov/page.jsp?id=1977) Each day has its own "Cases Scheduled" link.
