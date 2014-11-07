@@ -225,7 +225,7 @@ This page is a wiki. Please feel free to edit it as you work.
         * Entire archive listed here: http://www.ca3.uscourts.gov/oralargument/ListArgumentsAll.aspx
     * **DONE** 4th Circuit: [HTML](http://www.ca4.uscourts.gov/OAarchive/OAlist.asp), [RSS](http://pacer.ca4.uscourts.gov/calendar/OralArgumentAudioUpdates.rss)
     * **DONE** [5th Circuit](http://www.ca5.uscourts.gov/OralArgumentRecordings.aspx): files are in form: http://www.ca5.uscourts.gov/OralArgRecordings/09/##-#####_M-D-YYYY.wma
-    * **IMPOSSIBLE** 6th Circuit: None that I can find.
+    * **DONE** [6th Circuit](http://www.ca6.uscourts.gov/internet/court_audio/aud1.php)
     * **DONE** [7th Circuit](http://www.ca7.uscourts.gov/fdocs/docs.fwx): Past week. Files are in form: http://www.ca7.uscourts.gov/fdocs/docs.fwx?submit=showbr&shofile=##-####_001.mp3
     * **DONE** [8th Circuit](http://8cc-www.ca8.uscourts.gov/circ8rss.xml): Files are in form: http://8cc-www.ca8.uscourts.gov/OAaudio/2010/2/######.MP3 (case number w/o hyphen)
     * **DONE** [9th Circuit](http://www.ca9.uscourts.gov/media/):  files are linked to in form: http://www.ca9.uscourts.gov/media/view_subpage.php?pk_id=0000005305 (random #?) and then on a subsequent page: http://www.ca9.uscourts.gov/datastore/media/2010/04/09/##-#####.wma 
