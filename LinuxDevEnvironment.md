@@ -1,3 +1,5 @@
+Note: These instructions are deprecated now that we have moved from BitBucket to GitHub.
+
 Juriscraper on Linux in 10 Easy Steps 
 
 --- Let's get your virtual BitBucket account and personal Juriscraper repo setup first ---
