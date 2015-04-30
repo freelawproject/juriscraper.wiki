@@ -185,6 +185,7 @@ This page is a wiki. Please feel free to edit it as you work.
     * [Oregon Ct. App.](http://www.publications.ojd.state.or.us/Pages/OpinionsCOA.aspx) **TODO**
 * **DONE** [Pennsylvania](http://www.pacourts.us/courts/supreme-court/court-opinions/)
 * **DONE** [Rhode Island](http://www.courts.ri.gov/Courts/SupremeCourt/Opinions/Opinions%20%282012-2013%29.aspx)
+    * [Rhode Island Superior Court](https://www.courts.ri.gov/Courts/SuperiorCourt/Pages/Decisions.aspx)
 * **DONE** [South Carolina](http://www.judicial.state.sc.us/opinions/indexSCPub.cfm?year=2014&month=06)
     * [South Carolina Ct. App.](http://www.judicial.state.sc.us/opinions/indexCOAPub.cfm) **TODO**
 * **DONE** [South Dakota](http://www.sdjudicial.com/sc/scopinions.aspx)
