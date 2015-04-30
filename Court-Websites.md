@@ -175,6 +175,7 @@ This page is a wiki. Please feel free to edit it as you work.
 * **DONE** North Carolina:
     * **DONE** [North Carolina](http://appellate.nccourts.org/opinions/?c=sc&year=2014)
     * **DONE** North Carolina Court of Appeals
+    * North Carolina Business Court [ncsuperct](http://www.ncbusinesscourt.net/new/opinions/)
 * **DONE** [North Dakota](http://www.ndcourts.gov/opinions/month/May2014.htm)
     * Shows how two example files can be used for extensive testing.
 * **DONE** [North Dakota Court of Appeals](http://www.ndcourts.gov/opinions/month/May2014.htm)
