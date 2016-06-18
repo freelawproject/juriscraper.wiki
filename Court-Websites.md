@@ -235,24 +235,69 @@ This page is a wiki. Please feel free to edit it as you work.
 
 ## States
 A good [list of links from NCSC is here](http://www.ncsc.org/Topics/Appellate/Appellate-Procedure/State-Links.aspx?cat=Appellate%20Court%20Oral%20Arguments%20Online).
+
+### Audio available: 
+ * Alaska
+    * [Supreme Court](http://www.360north.org/alaska-supreme-court/?startPage=1) Select cases. Must click through to each case for audio link. 
  * Colorado
     * [Supreme Court](http://www.courts.state.co.us/Courts/Supreme_Court/Oral_Arguments/Index.cfm) Straightforward
     * [Court of Appeals](http://www.courts.state.co.us/Courts/Court_of_Appeals/Oral_Arguments/Index.cfm) Same format.
- * [Delaware](http://courts.delaware.gov/supreme/audioargs.stm) (Video seems preferred in 2014)
- * [Hawaii](http://www.courts.state.hi.us/courts/oral_arguments/recordings_archive.html) Have to follow link to get to page with audio file link.
+ * [Hawaii](http://www.courts.state.hi.us/courts/oral_arguments/recordings_archive) Have to follow link to get to page with audio file link.
+ * [Indiana] (https://mycourts.in.gov/arguments/) Supreme, Appeals, and Tax. Video too. Must follow link to individual case page.
  * Illinois
     * [Supreme Court](http://www.state.il.us/court/Media/On_Demand.asp) Audio and Video
     * [Illinois Ct. App.](http://www.state.il.us/court/Media/Appellate/) All 5 Districts + Workers Comp.
- * [Indiana](https://mycourts.in.gov/arguments/) Supreme, Appeals, and Tax. Video too. Must follow link to individual case page.
- * [Kansas](http://www.kscourts.org/kansas-courts/supreme-court/archived-arguments.asp) (No direct audio link; uses javascript or something)
- * [Maryland](http://www.courts.state.md.us/coappeals/webcasts/webcastarchive.html) VIDEO ONLY! **DONE**
- * [Massachusetts](http://www2.suffolk.edu/sjc/) Videos
  * [Michigan](http://courts.mi.gov/Courts/MichiganSupremeCourt/oral-arguments/Pages/default.aspx) Click-through for each
- * [Missouri](http://www.courts.mo.gov/page.jsp?id=1977) Each day has its own "Cases Scheduled" link.
+ * [Missouri](http://www.courts.mo.gov/SUP/index.nsf/Docket?OpenView) Each day has its own "Case summary" link.
  * [Nebraska](https://supremecourt.nebraska.gov/sc/archive/2014-10)
- * [North Dakota](http://www.ndcourts.gov/Calendar/) Typically posted by 5pm on day of argument.
+ * [North Dakota](http://www.ndcourts.gov/Calendar/) Typically posted by 5pm on day of argument. Recent cases in sidebar, click through to each case. 
  * [Tennessee](http://www.tncourts.gov/courts/supreme-court/oral-arguments) Supreme, Ct. App., Ct. Crim. App., & Workers Comp. (No direct audio link; uses javascript or something)
- * [Utah](https://www.utcourts.gov/courts/sup/streams/) Seems like "Session" files may be redundant. Check.
+ * Texas
+    * [Supreme Court](http://www.texasbarcle.com/CLE/TSCSearchResults.asp) Audio and Video
+ * Utah
+    * [Supreme Court](http://65.100.237.89/courts/sup/streams/) Seems like "Session" files may be redundant. Check.
+    * [Court of Appeals](http://65.100.237.89/courts/appell/streams/)
+ * Virginia
+    * [Supreme Court](http://www.courts.state.va.us/courts/scv/oral_arguments/home.html)
+    * [Court of Appeals](http://www.courts.state.va.us/courts/scv/oral_arguments/home.html)
+ * Washington
+    * Supreme court is video only (see below)
+    * [Court of Appeals Division 1](https://www.courts.wa.gov/appellate_trial_courts/appellateDockets/index.cfm?fa=appellateDockets.showDateList&courtId=a01&archive=y) click-through for each date
+    * [Court of Appeals Division 2](https://www.courts.wa.gov/appellate_trial_courts/appellateDockets/index.cfm?fa=appellateDockets.showDateList&courtId=a02&archive=y) click through for each date
+    * [Court of Appeals Division 3](https://www.courts.wa.gov/appellate_trial_courts/appellateDockets/index.cfm?fa=appellateDockets.showDateList&courtId=a03&archive=y) click through for each date 
+ * Wisconsin
+    * [Supreme Court](https://www.wicourts.gov/supreme/scoa.jsp?docket_number=&begin_date=&end_date=&party_name=&sortBy=date)
+    * [Court of Appeals](https://www.wicourts.gov/opinions/aoralarguments.htm) Only available for Court of Appeals District II. Must provide search criteria. Seem to be very scant. 
+
+### Video: 
+ * Alaska
+    * [Supreme Court](http://www.360north.org/alaska-supreme-court/?startPage=1) Select cases. Must click through to each case. 
+ * Arizona 
+    * [Supreme Court](http://www.azcourts.gov/AZ-Supreme-Court/Live-Archived-Video) Video only
+ * Arkansas
+    * [Supreme Court](http://arkansas-sc.granicus.com/ViewPublisher.php?view_id=2)
+ * [Delaware](http://courts.delaware.gov/supreme/oralarguments/) (Video seems preferred in 2014, same through 2016)
+ * [Indiana](https://mycourts.in.gov/arguments/) Supreme, Appeals, and Tax. Video too. Must follow link to individual case page.
+ * Florida
+    * [Supreme Court](http://www.wfsu.org/gavel2gavel/)
+    * [Fourth District Court of Appeal](http://www.4dca.org/Archived%20videos.shtml)
+    * [Fifth District Court of Appeal](http://www.5dca.org/ArchivedOAs/archivedoralarg.htm) Must click through to a PDF for individual days of arguments, which then contain strange links to video. 
+ * [Georgia](http://www.gasupreme.us/court-information/oral-arguments/)
+ * [Kansas](http://www.kscourts.org/kansas-courts/supreme-court/archived-arguments.asp) Must click through to each month
+ * [Indiana] (https://mycourts.in.gov/arguments/) Supreme, Appeals, and Tax. Video too. Must follow link to individual case page.
+ * Illinois
+    * [Supreme Court](http://www.state.il.us/court/Media/On_Demand.asp) Audio and Video
+    * [Illinois Ct. App.](http://www.state.il.us/court/Media/Appellate/) All 5 Districts + Workers Comp.
+ * [Maryland](http://www.courts.state.md.us/coappeals/webcasts/webcastarchive.html) VIDEO ONLY! **DONE**
+ * [Nebraska](https://supremecourt.nebraska.gov/sc/archive/2014-10)
+ * [New Jersey](http://www.judiciary.state.nj.us/webcast/archive.html)
+ * [New York](http://www.nycourts.gov/ctapps/OA-Archives.htm)
+ * [Massachusetts](http://www2.suffolk.edu/sjc/) Videos
+ * [Michigan](http://www.michbar.org/courts/virtualcourt)
+ * [Ohio](http://www.ohiochannel.org/collections/supreme-court-of-ohio;jsessionid=4af49a3756ad81151909ce0c8c3e?0)
+ * Texas
+    * [Supreme Court](http://www.texasbarcle.com/CLE/TSCSearchResults.asp) 
+ * [Washington Supreme Court](http://www.tvw.org/archives) requires search for Supreme Court 
 
 # By Technique #
 
