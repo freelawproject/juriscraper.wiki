@@ -299,19 +299,5 @@ A good [list of links from NCSC is here](http://www.ncsc.org/Topics/Appellate/Ap
     * [Supreme Court](http://www.texasbarcle.com/CLE/TSCSearchResults.asp) 
  * [Washington Supreme Court](http://www.tvw.org/archives) requires search for Supreme Court 
 
-# By Technique #
-
-* Regular Expressions
-    * [California](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states/state/cal.py)
-    * [Massachusetts](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states/state/mass.py)
-    * [Rhode Island (precedential)](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states/state/ri_p.py)
-    * [Idaho Ct. Appeal (Civil) (backscraper)](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states_backscrapers/state/idahoctapp_civil.py)
-    * [South Dakota (backscraper)](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states_backscrapers/state/sd.py)
-    * [North Dakota (backscraper)](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states_backscrapers/state/nd.py)
-    * [1st Circuit](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states/federal_appellate/ca1.py)
-    * [8th Circuit](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states/federal_appellate/ca8.py)
-    * [U.S. Court of Federal Claims](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states/federal_special/uscfc.py)
-    * [U.S. Court of Federal Claims (Vaccine) (unpublished)](https://github.com/freelawproject/juriscraper/blob/master/opinions/united_states/federal_special/uscfc_vaccine_u.py)
-
 
 [1]: https://www.courtlistener.com/coverage/#scraped-jurisdictions
