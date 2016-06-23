@@ -239,7 +239,7 @@ A good [list of links from NCSC is here](http://www.ncsc.org/Topics/Appellate/Ap
 ### Audio available: 
  * Alaska
     * [Supreme Court](http://www.360north.org/alaska-supreme-court/?startPage=1) Select cases. Must click through to each case for audio link. 
- * Colorado
+ * Colorado: audio generally available only for pre-7/1/2015 arguments.  Video only going forward. 
     * [Supreme Court](http://www.courts.state.co.us/Courts/Supreme_Court/Oral_Arguments/Index.cfm) Straightforward
     * [Court of Appeals](http://www.courts.state.co.us/Courts/Court_of_Appeals/Oral_Arguments/Index.cfm) Same format.
  * [Hawaii](http://www.courts.state.hi.us/courts/oral_arguments/recordings_archive) Have to follow link to get to page with audio file link.
@@ -276,6 +276,9 @@ A good [list of links from NCSC is here](http://www.ncsc.org/Topics/Appellate/Ap
     * [Supreme Court](http://www.azcourts.gov/AZ-Supreme-Court/Live-Archived-Video) Video only
  * Arkansas
     * [Supreme Court](http://arkansas-sc.granicus.com/ViewPublisher.php?view_id=2)
+ * Colorado: Video available from 7/1/15 on.  
+    * [Supreme Court](http://www.courts.state.co.us/Courts/Supreme_Court/Oral_Arguments/Index.cfm) Straightforward
+    * [Court of Appeals](http://www.courts.state.co.us/Courts/Court_of_Appeals/Oral_Arguments/Index.cfm) Same format.
  * [Delaware](http://courts.delaware.gov/supreme/oralarguments/) (Video seems preferred in 2014, same through 2016)
  * [Indiana](https://mycourts.in.gov/arguments/) Supreme, Appeals, and Tax. Video too. Must follow link to individual case page.
  * Florida
