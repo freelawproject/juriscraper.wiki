@@ -297,6 +297,7 @@ A good [list of links from NCSC is here](http://www.ncsc.org/Topics/Appellate/Ap
  * [New York](http://www.nycourts.gov/ctapps/OA-Archives.htm)
  * [Massachusetts](http://www2.suffolk.edu/sjc/) Videos
  * [Michigan](http://www.michbar.org/courts/virtualcourt)
+    * Michigan Supreme Court is archiving [oral arg video on its YT channel](https://www.youtube.com/watch?v=07rxpxQ_KLk)
  * [Ohio](http://www.ohiochannel.org/collections/supreme-court-of-ohio;jsessionid=4af49a3756ad81151909ce0c8c3e?0)
  * Texas
     * [Supreme Court](http://www.texasbarcle.com/CLE/TSCSearchResults.asp) 
