@@ -5,13 +5,13 @@
 * California - https://www.gov.ca.gov/category/executive-orders/ (terrible site based on wordpress)
 * Colorado - https://www.colorado.gov/governor/2020-executive-orders (4 types A-D, but D are the most relevant)
 * Connecticut - https://portal.ct.gov/Office-of-the-Governor/Governors-Actions/Executive-Orders (numbered and lettered, e.g., 7C, 7D, 7E...)
-* Delaware - 
-* Florida
-* Georgia
-* Hawaii
-* Idaho
-* Illinois
-* Indiana
+* Delaware - https://governor.delaware.gov/executive-orders/ (dedicated pg; sequential #ing)
+* Florida - https://www.flgov.com/2020-executive-orders/ (dedicated 2020 pg; sequential #ing)
+* Georgia - https://gov.georgia.gov/executive-action/executive-orders/2020-executive-orders (dedicated 2020 pg; sequential #ing)
+* Hawaii - https://governor.hawaii.gov/executive-orders/ (dedicated pg; sequential #ing)
+* Idaho  - https://gov.idaho.gov/executive-orders/
+* Illinois - https://www2.illinois.gov/Pages/government/execorders/executive-orders.aspx#ExecOrder (slightly weird site, but dedicated pg; sequential #ing)
+* Indiana - 
 * Iowa
 * Kansas
 * Kentucky
