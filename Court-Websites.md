@@ -51,6 +51,7 @@ This page is a wiki. Please feel free to edit it as you work.
     * [Ho-Chunk Nation Supreme Court](http://www.ho-chunknation.com/?PageId=108)
     * [Ho-Chunk Nation Trial Court](http://www.ho-chunknation.com/?PageId=115)
         * [Ho-Chunk Nation Trial Court Redistricting and Reapportionment Cases](http://ho-chunknation.com/?PageId=211)
+* [Muscogee Creek Nation Supreme Court](http://www.creeksupremecourt.com/case-law/)
 * [Oneida Reporter](http://www.oneidanation.org/government/page.aspx?id=5096) (1992-2008) [Oneida Trial and Appellate Opinions](http://www.oneidanation.org/government/page.aspx?id=4808) (2009-2010)
 * [Tribal Court Clearinghouse](http://www.picosearch.com/cgi-bin/ts.pl?keyword=&go.x=0&go.y=0&index=130686&calln=2&query=court&opt=ANY) (2700+ opinions can be found searching for 'court')
 * more...
