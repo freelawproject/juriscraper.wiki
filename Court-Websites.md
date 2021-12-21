@@ -21,7 +21,7 @@ This page is a wiki. Please feel free to edit it as you work.
 * **DONE** [U.S. Court of Appeals for the Armed Forces](http://www.armfor.uscourts.gov/newcaaf/opinions.htm)
     * [U.S. Army Court of Criminal Appeals](https://www.jagcnet.army.mil/8525749F007224E4)
     * **DONE** [U.S. Navy-Marine Corps Court of Criminal Appeals](http://www.jag.navy.mil/courts/opinion_archive.htm)
-    * [U.S. Coast Guard Court of Criminal Appeals](http://www.uscg.mil/Legal/cca/Court_of_Criminal_Appeals_Opinions/Year2013/Year2013.asp)
+    * **DONE** [U.S. Coast Guard Court of Criminal Appeals](http://www.uscg.mil/Legal/cca/Court_of_Criminal_Appeals_Opinions/Year2013/Year2013.asp)
     * **DONE** [U.S. Air Force Court of Criminal Appeals](http://afcca.law.af.mil/content/opinions.php%3Ftabid=3.html)
 * [Judicial Panel On Multidistrict Litigation](http://www.jpml.uscourts.gov/) (will need to use PACER as filing date not available otherwise)
 * **DONE-ISH** [U.S. Court of Appeals for Veterans Claims](http://www.uscourts.cavc.gov/) 
@@ -60,7 +60,7 @@ This page is a wiki. Please feel free to edit it as you work.
 * [U.S. Army Court of Criminal Appeals](https://www.jagcnet.army.mil/ACCAOpinions#) (Opinions, Memorandum Opinions, and Summary Dispositions)
 * **DONE** [Navy-Marine Corps Court of Criminal Appeals](http://www.jag.navy.mil/courts/opinion_archive.htm)
 * **DONE** [U.S. Air Force Court of Criminal Appeals](http://afcca.law.af.mil/content/opinions.php%3Ftabid=3.html)
-* [Coast Guard Court of Criminal Appeals](http://www.uscg.mil/legal/cca/Court_of_Criminal_Appeals_Opinions/Court_of_Criminal_Appeals_Opinions.asp)
+* **DONE** [Coast Guard Court of Criminal Appeals](http://www.uscg.mil/legal/cca/Court_of_Criminal_Appeals_Opinions/Court_of_Criminal_Appeals_Opinions.asp)
 * **DONE** [Armed Services Board of Contract Appeals](http://www.asbca.mil/Decisions/decisions2014.html)
 
 # State and Territorial Courts #
@@ -196,7 +196,7 @@ This page is a wiki. Please feel free to edit it as you work.
 * **DONE** [Texas](http://www.search.txcourts.gov/Docket.aspx?coa=cossup&FullDate=5/24/2013)
     * **DONE** Texas Appellate Divisions
 * **DONE** [Utah](http://www.utcourts.gov/opinions/supopin/index.htm)
-    * [Utah Ct. App.](http://www.utcourts.gov/opinions/appopin/index.htm) **TODO**
+    * **DONE** [Utah Ct. App.](http://www.utcourts.gov/opinions/appopin/index.htm) **TODO**
 * **DONE** [Vermont](http://info.libraries.vermont.gov/supct/op.html)
 * **DONE** [Virginia](http://www.courts.state.va.us/scndex.htm)
 * **DONE** [Virginia Court of Appeals](http://www.courts.state.va.us/wpcap.htm)
@@ -211,7 +211,7 @@ This page is a wiki. Please feel free to edit it as you work.
 
 ## Status of U.S. Territories Courts
 * [American Samoa](http://www.asbar.org/archive/resources.htm)
-* [Guam](http://www.guamsupremecourt.com/Opinions/opinions.html) Backscrapers to 1996 possible.
+* **DONE** [Guam](http://www.guamsupremecourt.com/Opinions/opinions.html) Backscrapers to 1996 possible.
 * Northern Marianas Islands
     * [Supreme Court](http://www.cnmilaw.org/judicialbranch/supremecourt.html) Backscrapers to 1989 possible.
     * [Superior Court](http://www.cnmilaw.org/superior_12.htm)
